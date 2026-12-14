@@ -2,12 +2,6 @@
   "_readme": "Missions and experiments in space (pages/heritage.html and the home page). For each one, state what the group actually did.",
   "missions": [
     {
-      "year": "2012",
-      "name": "UniCubeSat-GG",
-      "type": "CubeSat",
-      "contribution": "Onboard computer, based on the ABACUS architecture developed for this mission."
-    },
-    {
       "year": "2014",
       "name": "TIGRISAT",
       "type": "3U CubeSat · launched 19 June 2014 from Yasny",
