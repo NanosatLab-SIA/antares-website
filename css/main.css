@@ -260,6 +260,52 @@ img.mission-logo { background: #ffffff; border-radius: 6px; padding: 4px; }
 .publication-authors { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
 .publication-venue { font-size: 15px; color: var(--space); margin-bottom: 12px; }
 
+/* Categories: collapsible, closed at first */
+.pub-area { margin-top: 18px; }
+.pub-area-summary {
+  display: flex; align-items: center; gap: 12px; cursor: pointer; list-style: none;
+  font-family: var(--font-head); font-size: 22px; font-weight: 600; color: var(--head);
+  padding: 12px 4px; border-bottom: 2px solid var(--accent);
+}
+.pub-area-summary::-webkit-details-marker { display: none; }
+.pub-area-summary:focus-visible { outline: 2px solid var(--space); outline-offset: 3px; }
+.pub-area-title { flex: 1; }
+.pub-area-count { font-family: var(--font-body); font-size: 13px; font-weight: 600; color: var(--pill-text); background: var(--pill-bg); border-radius: 999px; padding: 2px 10px; }
+.chevron { flex-shrink: 0; transition: transform 0.2s ease; }
+.pub-area[open] > .pub-area-summary .chevron { transform: rotate(180deg); }
+.pub-area > .publications-list { padding-top: 20px; gap: 18px; }
+
+/* One reference, IEEE order: authors, "title," venue */
+.publication-number { font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.publication-authors-row { display: flex; align-items: flex-start; gap: 6px; margin-bottom: 8px; }
+.publication-authors-row .publication-authors { margin-bottom: 0; min-width: 0; flex: 1; }
+.publication-authors.is-clamped { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.authors-toggle {
+  flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center;
+  width: 26px; height: 22px; padding: 0; border: 1px solid var(--line); border-radius: 4px;
+  background: var(--soft); color: var(--muted); cursor: pointer;
+}
+.authors-toggle:hover { color: var(--accent); border-color: var(--accent); }
+.authors-toggle[aria-expanded="true"] .chevron { transform: rotate(180deg); }
+.publication-venue em { font-style: italic; }
+
+/* Cite button and its menu */
+.publication-links { align-items: center; }
+button.pub-link { background: none; font: inherit; font-size: 13px; cursor: pointer; }
+.cite { position: relative; }
+.cite-menu {
+  position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; min-width: 190px;
+  display: flex; flex-direction: column; padding: 6px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 6px; box-shadow: var(--shadow);
+}
+.cite-menu[hidden] { display: none; }
+.cite-menu button {
+  text-align: left; background: none; border: 0; border-radius: 4px; padding: 8px 10px;
+  font: inherit; font-size: 14px; color: var(--text); cursor: pointer;
+}
+.cite-menu button:hover, .cite-menu button:focus-visible { background: var(--soft); color: var(--accent); outline: none; }
+@media (prefers-reduced-motion: reduce) { .chevron { transition: none; } }
+
 /* ---------- Footer ---------- */
 .footer { background: var(--foot-bg); color: var(--foot-text); border-top: 3px solid var(--logo-red); padding: 34px 0 20px; margin-top: 40px; }
 .footer-content { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; font-size: 15px; }
