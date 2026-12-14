@@ -65,7 +65,7 @@
     // Contacts from config (footer and Join us page)
     document.querySelectorAll('[data-config]').forEach(function (el) {
       const key = el.getAttribute('data-config');
-      const value = cfg[key];
+      const value = key === 'email' ? window.ui.email(cfg[key]) : cfg[key];
       if (!value) return;
       if (String(value).startsWith('TODO')) {
         el.innerHTML = window.ui.todo(value);
@@ -76,7 +76,8 @@
       else el.textContent = value;
     });
     document.querySelectorAll('a[data-config-href]').forEach(function (a) {
-      const value = cfg[a.getAttribute('data-config-href')];
+      const hrefKey = a.getAttribute('data-config-href');
+      const value = hrefKey === 'email' ? window.ui.email(cfg[hrefKey]) : cfg[hrefKey];
       if (value && !String(value).startsWith('TODO')) a.href = a.getAttribute('data-config-href') === 'email' ? 'mailto:' + value : value;
     });
 

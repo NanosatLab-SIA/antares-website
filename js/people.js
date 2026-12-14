@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   try {
     const data = await dm.loadData('people');
     const L = data.leader;
-    const leaderEmail = isTodo(L.email) ? text(L.email) : `<a class="person-link" href="mailto:${esc(L.email)}">E-mail</a>`;
+    const leaderEmail = isTodo(L.email) ? text(L.email) : `<a class="person-link" href="mailto:${esc(window.ui.email(L.email))}">E-mail</a>`;
     leaderBox.innerHTML = `
       <div class="card leader-card">
         <img src="${esc(dm.asset(L.image))}" alt="${esc(L.name)}">
@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', async function () {
           <div class="person-name">${text(m.name)}</div>
           <div class="person-title">${text(m.role)}</div>
           <div class="person-interests">${text(m.interests)}</div>
-          <div class="person-links">${linkButtons(m.links, 'person-link')}</div>
+          <div class="person-links">${linkButtons(m.links, 'person-link')}${m.email && !isTodo(m.email) ? `<a class="person-link" href="mailto:${esc(window.ui.email(m.email))}">E-mail</a>` : ''}</div>
         </div>`).join('')}</div>` : `<p class="todo-block">TODO: add members to this group in data/people.json, or remove the group.</p>`}`).join('');
   } catch (e) {
     window.ui.showError(leaderBox, 'people');

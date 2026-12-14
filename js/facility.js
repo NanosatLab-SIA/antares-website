@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', async function () {
     const gallery = (f.gallery || []).length ? `<div class="gallery-grid gallery-grid-2">${f.gallery.map((g) => `
       <figure class="gallery-item"><a href="${esc(dm.asset(g.image))}"><img src="${esc(dm.asset(g.image))}" alt="${esc(g.alt)}" loading="lazy"></a>
       ${visible(g.caption) ? `<figcaption>${text(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : '';
-    const email = (window.SITE_CONFIG || {}).email;
+    const email = window.ui.email((window.SITE_CONFIG || {}).email);
 
     root.innerHTML = `
       <div class="container">

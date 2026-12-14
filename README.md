@@ -67,6 +67,16 @@ To update the publications page, replace `data/publications.json` with a new fil
 - `url` (optional): link shown as "Scopus" when there is no DOI.
 - `fullLists`: the links in the "Full lists" box on the right.
 
+## E-mail addresses
+
+E-mail addresses (`js/config.js`, `data/people.json`) are stored base64-encoded with a `b64:` prefix, so they are not in plain text in the repository. The site decodes them when it shows the page (`window.ui.email` in `js/data-manager.js`). To encode a new address:
+
+```
+printf '%s' 'name.surname@uniroma1.it' | base64
+```
+
+and write it as `"email": "b64:<result>"`. Base64 is not encryption: anyone can decode it. It only keeps the addresses away from bots that scan code for e-mail addresses.
+
 ## TODO: what we need from you
 
 Everything that is missing is marked with `TODO`:

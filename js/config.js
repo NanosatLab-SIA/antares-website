@@ -13,8 +13,8 @@ window.SITE_CONFIG = {
   linkedin: 'TODO: LinkedIn page URL',
 
   // Group contact e-mail (footer, home page, Join us page).
-  // Written in two pieces so that spam bots scanning this file for addresses do not find it.
-  email: ['nanosatlab.sia', 'uniroma1.it'].join('@'),
+  // Base64-encoded with the 'b64:' prefix, so it is not in plain text here (see README.md, 'E-mail addresses').
+  email: 'b64:bmFub3NhdGxhYi5zaWFAdW5pcm9tYTEuaXQ=',
 
   address: 'Via Salaria 851, 00138 Rome, Italy',
 

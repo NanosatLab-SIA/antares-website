@@ -46,6 +46,13 @@ window.ui = {
     const text = String(value).replace(/^TODO:?\s*/, '');
     return `<span class="todo">[TODO: ${window.ui.esc(text)}]</span>`;
   },
+  // E-mail address stored as 'b64:<base64>' (see README.md): decoded only when the page is shown.
+  // Plain addresses and TODO values are returned unchanged.
+  email(value) {
+    const v = String(value == null ? '' : value).trim();
+    if (!v.startsWith('b64:')) return v;
+    try { return atob(v.slice(4)); } catch (e) { return ''; }
+  },
   // Text value: escaped, or a TODO marker.
   text(value) {
     if (value == null || value === '') return '';
