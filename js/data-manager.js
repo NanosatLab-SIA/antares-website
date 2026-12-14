@@ -68,5 +68,38 @@ window.ui = {
   },
   showError(container, what) {
     if (container) container.innerHTML = `<div class="error-message">Unable to load ${what}. Please try again later.</div>`;
+  },
+  // For pages built from ?id= (project.html, facility.html): title, description and canonical link
+  // of the item shown, so that search engines index each project or lab as its own page.
+  setPageMeta({ title, description }) {
+    const plain = (v) => (v && !window.ui.isTodo(v) ? String(v).trim() : '');
+    const setMeta = (selector, attrName, attrValue, content) => {
+      if (!content) return;
+      let el = document.head.querySelector(selector);
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute(attrName, attrValue);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('content', content);
+    };
+    const t = plain(title);
+    const d = plain(description);
+    if (t) document.title = `${t} · ANTARES Research Group`;
+    setMeta('meta[name="description"]', 'name', 'description', d);
+    setMeta('meta[property="og:title"]', 'property', 'og:title', t && document.title);
+    setMeta('meta[property="og:description"]', 'property', 'og:description', d);
+    const site = String((window.SITE_CONFIG || {}).siteUrl || '').replace(/\/$/, '');
+    const id = new URLSearchParams(window.location.search).get('id');
+    if (!site || !id) return;
+    const url = `${site}${window.location.pathname.replace(/^.*(\/pages\/[^/]+)$/, '$1')}?id=${encodeURIComponent(id)}`;
+    let link = document.head.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.setAttribute('rel', 'canonical');
+      document.head.appendChild(link);
+    }
+    link.setAttribute('href', url);
+    setMeta('meta[property="og:url"]', 'property', 'og:url', url);
   }
 };

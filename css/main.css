@@ -133,7 +133,7 @@ img { max-width: 100%; display: block; }
 .vision-highlight { color: var(--space); }
 .hero-content-layout { display: grid; grid-template-columns: 320px 1fr; gap: 60px; align-items: start; }
 .hero-logo-section { display: flex; justify-content: center; }
-.main-logo-img { width: 290px; height: 290px; padding: 14px; border-radius: 50%; background: #ffffff; box-shadow: 0 0 0 1px var(--line), 0 6px 20px rgba(3, 45, 73, 0.12); }
+.main-logo-img { width: 290px; height: 290px; padding: 3px; border-radius: 50%; background: #ffffff; box-shadow: 0 0 0 1px var(--line), 0 6px 20px rgba(3, 45, 73, 0.12); }
 .welcome-text { color: var(--sub); text-align: justify; margin-bottom: 26px; }
 .research-overview h3 { font-size: 17px; margin-bottom: 14px; }
 .research-list { list-style: none; }
@@ -179,10 +179,6 @@ img { max-width: 100%; display: block; }
 /* ---------- Cards ---------- */
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
 .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
-.facility-card { overflow: hidden; }
-.facility-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-.facility-card img.card-logo { object-fit: contain; background: #ffffff; padding: 16px; border-bottom: 1px solid var(--line); }
-.facility-card .card-body { padding: 16px 18px; }
 .card-title { font-family: var(--font-head); font-weight: 700; font-size: 18px; color: var(--head); }
 .card-text { font-size: 15px; color: var(--sub); }
 

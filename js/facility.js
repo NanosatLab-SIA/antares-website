@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       root.innerHTML = '<div class="container"><p class="error-message">Laboratory not found. <a href="facilities.html">Back to facilities</a></p></div>';
       return;
     }
-    document.title = `${f.name} · ANTARES Research Group`;
+    window.ui.setPageMeta({ title: f.name, description: f.summary });
     let projects = [];
     try { projects = (await dm.loadData('projects')).projects; } catch (e) { /* related projects are optional */ }
     const related = (f.relatedProjects || []).map((pid) => projects.find((p) => p.id === pid)).filter(Boolean)

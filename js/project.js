@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       root.innerHTML = '<div class="container"><p class="error-message">Project not found. <a href="projects.html">Back to projects</a></p></div>';
       return;
     }
-    document.title = `${p.title} · ANTARES Research Group`;
+    window.ui.setPageMeta({ title: p.title, description: p.summary || p.tagline });
     const fact = (label, raw, html) => visible(raw) ? `<div class="fact"><div class="fact-label">${label}</div><div class="fact-value">${html || text(raw)}</div></div>` : '';
     const partners = (p.partners || []).filter(visible).map(text).join(' · ');
     const links = Object.entries(p.links || {}).filter(([, v]) => visible(v)).map(([k, v]) => isTodo(v)

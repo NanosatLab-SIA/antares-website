@@ -1,0 +1,41 @@
+# robots.txt: ANTARES Research Group website
+#
+# Search engines (Google, Bing, DuckDuckGo, Yandex, Baidu, ...) may index the whole site.
+# CSS, JavaScript and data/*.json stay open on purpose: the pages are built from them,
+# and search engines need them to see the content.
+#
+# robots.txt is a request, not a lock: well-behaved crawlers follow it, spam bots ignore it.
+
+User-agent: *
+Allow: /
+
+# Crawlers that collect content to train AI models.
+# AI search assistants that cite their sources (OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, PerplexityBot) are not listed here, so the group can still be found there.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: ImagesiftBot
+User-agent: Timpibot
+Disallow: /
+
+# SEO and marketing crawlers: heavy traffic, no benefit for the site.
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: serpstatbot
+Disallow: /
+
+Sitemap: https://antares.scuolaingegneriaerospaziale.it/sitemap.xml
