@@ -1,14 +1,882 @@
 {
-  "_readme": "Selected publications shown on pages/publications.html. Add only verified entries (authors, title, venue, year, DOI). The full list stays on IRIS and ORCID.",
+  "_readme": "Selected publications from 2010 onward, grouped by ANTARES research area. Bibliographic metadata from the October 2026 Scopus-derived CV exports and the previously compiled bibliography. Format: see the 'Publications' section of README.md.",
   "fullLists": [
-    { "label": "IRIS Sapienza (institutional repository)", "url": "https://iris.uniroma1.it/" },
-    { "label": "ORCID · Augusto Nascetti", "url": "https://orcid.org/0000-0001-8138-7494" },
-    { "label": "TODO: Google Scholar or Scopus profile", "url": "" }
+    {
+      "label": "IRIS Sapienza (institutional repository)",
+      "url": "https://iris.uniroma1.it/"
+    },
+    {
+      "label": "ORCID · Augusto Nascetti",
+      "url": "https://orcid.org/0000-0001-8138-7494"
+    }
   ],
   "areas": [
-    { "title": "Sensors & Microelectronics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
-    { "title": "Lab-on-Chip & Space Bioanalytics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
-    { "title": "Embedded Systems & Flight Electronics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
-    { "title": "Small Satellites & Mission Operations", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] }
+    {
+      "title": "Sensors & Microelectronics",
+      "items": [
+        {
+          "title": "Characterization of Hydrogenated Amorphous Silicon Detectors With Clinical Photon and Electron Beams",
+          "authors": "M. Ponzecchi, K. Kanxheri, L. Servoli, M. V. Rossi, E. Gazzera, G. Insero, S. Pallotta, M. Fabi, C. Grimani, F. Sabbatini, M. Villani, S. Aziz, L. Calcagnile, A. P. Caricato, M. Martino, G. Maruccio, A. G. Monteduro, G. Quarta, S. Rizzato, R. Catalano, G. A. P. Cirrone, G. Cuttone, M. Guarrera, G. Petringa, L. Frontini, V. Liberali, A. Stabile, M. M. S. Vasquez, F. Cittadini, T. Croci, M. Ionica, M. Menichelli, A. Morozzi, D. Passeri, M. Pedio, F. Peverini, P. Placidi, N. Zema, D. Caputo, G. D. Cesare, N. Lovecchio, A. Nascetti, M. Cazzanelli, H. Hasnaoui, M. Polo, A. Quaranta, D. Calvo, R. Cirio, P. D. Remigis, F. Lenta, G. Mazza, R. J. Wheadon, S. Dunand, G. Konstantinou, N. Wyrsch, B. Loris, A. Bashiri, M. Large, M. Petasecca, C. Talamonti",
+          "venue": "IEEE Sensors Journal, Article in press, 2026.",
+          "doi": "10.1109/JSEN.2026.3689750"
+        },
+        {
+          "title": "Comparison of the performance of a-Si:H sensors designed with different contacts configurations",
+          "authors": "F. Cittadini, B. Gianfelici, M. Menichelli, D. Caputo, S. Aziz, L. Barraud, A. Bashiri, C. Buti, L. Calcagnile, D. Calvo, A. P. Caricato, R. Catalano, M. Cazzanelli, G. de Cesare, R. Cirio, G. A. P. Cirrone, T. Croci, G. Cuttone, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, H. Hasnaoui, G. Insero, M. Ionica, K. Kanxheri, G. Konstantinou, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, A. G. Monteduro, A. Morozzi, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, P. Placidi, M. Polo, M. Ponzecchi, A. Quaranta, G. Quarta, P. De Remigis, S. Rizzato, F. Sabbatini, R. Sandhu, A. Stabile, C. Talamonti, L. Tosti, M. M. S. Vasquez, A. Verdini, M. Villani, R. J. Wheadon, N. Wyrsch, L. Servoli",
+          "venue": "Journal of Instrumentation, vol. 21, no. 8, Early Access, 2026.",
+          "doi": "10.1088/1748-0221/21/08/C08023"
+        },
+        {
+          "title": "Electro-Physical Model of Amorphous Silicon Junction Field-Effect Transistors for Energy-Efficient Sensor Interfaces in Lab-on-Chip Platforms",
+          "authors": "N. Lovecchio, G. Petrucci, F. Cappelli, M. Baldini, V. Ferrara, A. Nascetti, G. d. Cesare, D. Caputo",
+          "venue": "Chips, vol. 5, no. 1, 2026.",
+          "doi": "10.3390/chips5010001"
+        },
+        {
+          "title": "Low-power LGAD-Timepix dosimeter for biological space radiation monitoring",
+          "authors": "M. Caselle, N. Sharif, M. Fiederle, S. Stankov, M. Gruber, V. Omrani, L. Nardi, P. Abbasrezae, T. B. De Albuquerque, D. Caputo, N. Lovecchio, G. Petrucci, F. Costantini, A. Di Serafino, M. Mirasoli, D. Calabria, M. Zangheri, A. Pace, E. Lazzarini, M. M. Calabretta, M. Guardigli, E. Michelini, F. Lorenzini, L. Popova, A. Donati, D. Billi, C. M. Martella, G. Di Stefano, H. Gardeniers, A. Nascetti",
+          "venue": "Journal of Instrumentation, vol. 21, no. 2, 2026.",
+          "doi": "10.1088/1748-0221/21/02/C02031"
+        },
+        {
+          "title": "Mechanical Stability of Amorphous Silicon Thin-Film Devices on Polyimide for Flexible Sensor Platforms",
+          "authors": "G. Petrucci, F. Cappelli, M. Baldini, F. Costantini, A. Nascetti, G. de Cesare, D. Caputo, N. Lovecchio",
+          "venue": "Sensors, vol. 26, no. 3, 2026.",
+          "doi": "10.3390/s26031026"
+        },
+        {
+          "title": "Response modelling of a-Si:H detector read by TetrAMM picoammeter exposed to a clinical electron beam",
+          "authors": "F. Cittadini, K. Kanxheri, M. Ponzecchi, C. Talamonti, M. Menichelli, R. Sacchi, S. Giordanengo, A. Vignati, U. Deut, D. M. Olivares, S. Aziz, L. Barraud, A. Bashiri, C. Buti, L. Calcagnile, D. Calvo, D. Caputo, A. P. Caricato, R. Catalano, M. Cazzanelli, G. de Cesare, R. Cirio, G. A. P. Cirrone, T. Croci, G. Cuttone, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, H. Hasnaoui, G. Insero, M. Ionica, G. Konstantinou, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, A. G. Monteduro, A. Morozzi, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, P. Placidi, M. Polo, A. Quaranta, G. Quarta, P. De Remigis, S. Rizzato, F. Sabbatini, R. Sandhu, A. Stabile, L. Tosti, M. M. S. Vasquez, A. Verdini, M. Villani, R. J. Wheadon, N. Wyrsch, L. Servoli",
+          "venue": "Journal of Instrumentation, vol. 21, no. 3, 2026.",
+          "doi": "10.1088/1748-0221/21/03/C03005"
+        },
+        {
+          "title": "Skin dosimetry in megavoltage radiotherapy using hydrogenated amorphous silicon on a tissue-equivalent flexible substrate",
+          "authors": "A. Bashiri, C. Anderson, J. Posar, S. Pavitt, Y. Dookie, J. McNamara, R. Sandhu, S. Aziz, L. Calcagnile, D. Calvo, D. Caputo, A. P. Caricato, R. Catalano, M. Cazzanelli, R. Cirio, G. A. P. Cirrone, F. Cittadini, T. Croci, G. Cuttone, G. de Cesare, P. de Remigis, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, H. Hasnaoui, G. Insero, M. Ionica, K. Kanxheri, G. Konstantinou, F. Lenta, V. Liberali, L. Barraud, N. Lovecchio, M. Ponzecchi, G. Maruccio, M. Martino, G. Mazza, M. Menichelli, A. G. Monteduro, A. Morozzi, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, G. Petringa, F. Peverini, P. Placidi, M. Polo, A. Quaranta, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, L. Tosti, M. S. V. Mora, A. Verdini, M. Villani, R. J. Wheadon, N. Wyrsch, M. Petasecca",
+          "venue": "Physics in Medicine and Biology, vol. 71, no. 15, 2026.",
+          "doi": "10.1088/1361-6560/ae8ef6"
+        },
+        {
+          "title": "Cleopatra: a 12-channel recycling integrator ASIC for the readout of hydrogenated amorphous silicon detectors in radiotherapy dosimetry",
+          "authors": "G. Mazza, R. Wheadon, F. Lenta, C. Buti, M. Fabi, C. Grimani, S. Pallotta, F. Sabbatini, C. Talamonti, M. Villani, S. Aziz, L. Calcagnile, A. P. Caricato, M. Martino, G. Maruccio, A. G. Monteduro, G. Quarta, S. Rizzato, R. Catalano, G. A. P. Cirrone, G. Cuttone, M. C. Guarrera, G. Petringa, L. Frontini, V. Liberali, A. Stabile, M. Vasquez, T. Croci, M. Ionica, K. Kanxheri, M. Menichelli, A. Morozzi, F. Moscatelli, D. Passeri, M. Pedio, F. Peverini, P. Placidi, L. Servoli, L. Tosti, N. Zema, D. Caputo, G. De Cesare, N. Lovecchio, A. Nascetti, D. Calvo, R. Cirio, P. De Remigis, S. Dunand, J. E. Thomet, M. Large, M. Petasecca, A. Bashiri, L. Piccolo, N. Wyrsch",
+          "venue": "Journal of Instrumentation, vol. 20, no. 1, 2025.",
+          "doi": "10.1088/1748-0221/20/01/C01034"
+        },
+        {
+          "title": "Comparison of the measured and simulated dose responses within the AstroBio CubeSat payload during its mission in the Van Allen Belt",
+          "authors": "N. Burgio, A. Santagata, A. Nascetti, S. Carletta, J. R. Brucato, M. Corcione, M. Frullini, L. Iannascoli, G. Impresario, A. Meneghin, S. Pirrotta, G. Palmerini, A. Quintino",
+          "venue": "Radiation Detection Technology and Methods, vol. 9, no. 3, pp. 533–543, 2025.",
+          "doi": "10.1007/s41605-024-00508-2"
+        },
+        {
+          "title": "Effect of Intrinsic Layer Thickness on the Performances of Amorphous Silicon P-I-N Junction",
+          "authors": "N. Lovecchio, S. Casalinuovo, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1263 LNEE, pp. 199–204, 2025.",
+          "doi": "10.1007/978-3-031-71518-1_22"
+        },
+        {
+          "title": "Hydrogenated Amorphous Silicon Charge-Selective Contact Devices on a Polyimide Flexible Substrate for Dosimetry and Beam Flux Measurements",
+          "authors": "M. Menichelli, S. Aziz, A. Bashiri, M. Bizzarri, C. Buti, L. Calcagnile, D. Calvo, M. Caprai, D. Caputo, A. P. Caricato, R. Catalano, M. Cazzanelli, R. Cirio, G. A. P. Cirrone, F. Cittadini, T. Croci, G. Cuttone, G. de Cesare, P. De Remigis, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, H. Hasnaoui, M. Ionica, K. Kanxheri, M. Large, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, A. G. Monteduro, A. Morozzi, A. Nascetti, S. Pallotta, A. Papi, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, P. Placidi, M. Polo, A. Quaranta, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, J. E. Thomet, L. Tosti, M. S. V. Mora, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema",
+          "venue": "Sensors, vol. 25, no. 4, 2025.",
+          "doi": "10.3390/s25041263"
+        },
+        {
+          "title": "Light Stability of Amorphous Silicon Photosensors for Biomolecular Recognition",
+          "authors": "G. Petrucci, F. Cappelli, M. Baldini, A. Nascetti, F. Costantini, G. de Cesare, N. Lovecchio, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1497 LNEE, pp. 158–163, 2025.",
+          "doi": "10.1007/978-3-032-08271-8_25"
+        },
+        {
+          "title": "Preliminary Tests on a Wearable Moisture Sensor System for Monitoring Astronauts' Wound Healing",
+          "authors": "E. Pittella, F. Ramundo, P. Granello, A. Nascetti, M. S. Farissi, D. Calabria, G. Cortelli, F. Decataldo, B. Fraboni, I. Gualandi, E. Lazzarini, F. Mariani, A. Pace, E. Scavetta, M. Tessarolo, V. Vurro, M. Mirasoli, E. Sayin, F. Cialdai, L. Notari, C. Risaliti, M. Monici, E. Gabriele, F. Lorenzini, P. Luciano",
+          "venue": "IEEE International Symposium on Medical Measurements and Applications, MeMeA, no. 2025, 2025.",
+          "doi": "10.1109/MeMeA65319.2025.11067987"
+        },
+        {
+          "title": "Proton Irradiation on Hydrogenated Amorphous Silicon Flexible Devices",
+          "authors": "M. Menichelli, S. Aziz, A. Bashiri, M. Bizzarri, C. Buti, L. Calcagnile, D. Calvo, M. Caprai, D. Caputo, A. P. Caricato, R. Catalano, M. Cazzanelli, R. Cirio, G. A. P. Cirrone, F. Cittadini, T. Croci, G. Cuttone, G. de Cesare, P. De Remigis, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, H. Hasnaoui, M. Ionica, K. Kanxheri, M. Large, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, L. Maruccio, G. Mazza, A. G. Monteduro, A. Morozzi, A. Nascetti, S. Pallotta, A. Papi, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, P. Placidi, M. Polo, A. Quaranta, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, J. E. Thomet, M. S. V. Mora, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema, L. Tosti",
+          "venue": "IEEE Transactions on Nuclear Science, vol. 72, no. 12, pp. 3824–3829, 2025.",
+          "doi": "10.1109/TNS.2025.3619653"
+        },
+        {
+          "title": "Study of Amorphous Silicon Temperature Sensors in Saline Solution for Microwave Thermal Ablation",
+          "authors": "F. Cappelli, M. Baldini, G. Petrucci, A. Nascetti, G. de Cesare, N. Lovecchio, M. Cavagnaro, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1497 LNEE, pp. 184–190, 2025.",
+          "doi": "10.1007/978-3-032-08271-8_29"
+        },
+        {
+          "title": "Two-Color Sensor for Lab-on-Chip Applications",
+          "authors": "F. Cappelli, G. Petrucci, M. Baldini, N. Lovecchio, F. Costantini, M. Reverberi, A. Nascetti, G. De Cesare, D. Caputo",
+          "venue": "Conference Proceedings - 2025 International Workshop on Biomedical Applications, Technologies and Sensors, BATS 2025, pp. 145–149, 2025.",
+          "doi": "10.1109/BATS67559.2025.11336200"
+        },
+        {
+          "title": "A Front-End Circuit in 28 nm CMOS for Hydrogenated Amorphous Silicon Detectors in Clinical Dosimetry",
+          "authors": "G. Mazza, L. Piccolo, L. Antognini, S. Aziz, A. Bashiri, L. Calcagnile, D. Calvo, D. Caputo, A. P. Caricato, R. Catalano, R. Cirio, G. A. Pablo Cirrone, T. Croci, G. Cuttone, G. De Cesare, P. De Remigis, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, M. Ionica, K. Kanxheri, M. Large, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, M. Menichelli, A. G. Monteduro, A. Morozzi, F. Moscatelli, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, P. Placidi, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, J. E. Thomet, L. Tosti, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema",
+          "venue": "2024 13th International Conference on Modern Circuits and Systems Technologies, MOCAST 2024 - Proceedings, 2024.",
+          "doi": "10.1109/MOCAST61810.2024.10615398"
+        },
+        {
+          "title": "Characterization of Hydrogenated Amorphous Silicon Sensors on Polyimide Flexible Substrate",
+          "authors": "M. Menichelli, L. Antognini, S. Aziz, A. Bashiri, M. Bizzarri, L. Calcagnile, M. Caprai, D. Caputo, A. P. Caricato, R. Catalano, D. Chila, G. A. P. Cirrone, T. Croci, G. Cuttone, G. de Cesare, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Ionica, K. Kanxheri, M. Large, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, A. G. Monteduro, A. Morozzi, F. Moscatelli, A. Nascetti, S. Pallotta, A. Papi, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, L. Piccolo, P. Placidi, G. Quarta, S. Rizzato, G. Rossi, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, J. E. Thomet, L. Tosti, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema",
+          "venue": "IEEE Sensors Journal, vol. 24, no. 8, pp. 12466–12471, 2024.",
+          "doi": "10.1109/JSEN.2024.3359861"
+        },
+        {
+          "title": "Dosimetry of microbeam radiotherapy by flexible hydrogenated amorphous silicon detectors",
+          "authors": "M. J. Large, K. Kanxheri, J. Posar, S. Aziz, A. Bashiri, L. Calcagnile, D. Calvo, D. Caputo, A. P. Caricato, R. Catalano, R. Cirio, G. A. P. Cirrone, T. Croci, G. Cuttone, G. De Cesare, P. De Remigis, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Guarrera, M. Ionica, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, M. Menichelli, A. G. Monteduro, A. Morozzi, F. Moscatelli, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, G. Petringa, F. Peverini, P. Placidi, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, J. E. Thomet, L. Tosti, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema, M. Petasecca, C. Talamonti",
+          "venue": "Physics in Medicine and Biology, vol. 69, no. 15, 2024.",
+          "doi": "10.1088/1361-6560/ad64b5"
+        },
+        {
+          "title": "HASPIDE: a project for the development of hydrogenated amorphous silicon radiation sensors on a flexible substrate",
+          "authors": "L. Tosti, L. Antognini, S. Aziz, A. Bashiri, L. Calcagnile, D. Caputo, A. Caricato, R. Catalano, G. De Cesare, D. Chilà, G. Cirrone, T. Croci, G. Cuttone, S. Dunand, M. Fabi, L. Frontini, C. Grimani, M. Ionica, K. Kanxheri, M. Large, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, M. Menichelli, A. Monteduro, A. Morozzi, F. Moscatelli, A. Nascetti, S. Pallotta, D. Passeri, M. Pedio, M. Petasecca, G. Petringa, F. Peverini, L. Piccolo, P. Placidi, G. Quarta, S. Rizzato, F. Sabbatini, L. Servoli, A. Stabile, C. Talamonti, J. Thomet, M. Villani, R. Wheadon, N. Wyrsch, N. Zema",
+          "venue": "Journal of Instrumentation, vol. 19, no. 4, 2024.",
+          "doi": "10.1088/1748-0221/19/04/C04025"
+        },
+        {
+          "title": "Mobility Gaps of Hydrogenated Amorphous Silicon Related to Hydrogen Concentration and Its Influence on Electrical Performance",
+          "authors": "F. Peverini, S. Aziz, A. Bashiri, M. Bizzarri, M. Boscardin, L. Calcagnile, C. Calcatelli, D. Calvo, S. Caponi, M. Caprai, D. Caputo, A. P. Caricato, R. Catalano, R. Cirro, G. A. P. Cirrone, M. Crivellari, T. Croci, G. Cuttone, G. de Cesare, P. De Remigis, S. Dunand, M. Fabi, L. Frontini, L. Fanò, B. Gianfelici, C. Grimani, O. Hammad, M. Ionica, K. Kanxheri, M. Large, F. Lenta, V. Liberali, N. Lovecchio, M. Martino, G. Maruccio, G. Mazza, M. Menichelli, A. G. Monteduro, F. Moscatelli, A. Morozzi, A. Nascetti, S. Pallotta, A. Papi, D. Passeri, M. Petasecca, G. Petringa, I. Pis, P. Placidi, G. Quarta, S. Rizzato, A. Rossi, G. Rossi, F. Sabbatini, A. Scorzoni, L. Servoli, A. Stabile, S. Tacchi, C. Talamonti, J. Thomet, L. Tosti, G. Verzellesi, M. Villani, R. J. Wheadon, N. Wyrsch, N. Zema, M. Pedio",
+          "venue": "Nanomaterials, vol. 14, no. 19, 2024.",
+          "doi": "10.3390/nano14191551"
+        },
+        {
+          "title": "Thin-Film-Based Multifunctional System for Optical Detection and Thermal Treatment of Biological Samples",
+          "authors": "N. Lovecchio, F. Costantini, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Biosensors, vol. 12, no. 11, 2022.",
+          "doi": "10.3390/bios12110969"
+        },
+        {
+          "title": "Large-Area Thin Film Heater for Thermal Treatments in Lab-on-Chip",
+          "authors": "N. Lovecchio, G. De Cesare, A. Nascetti, F. Costantini, D. Caputo",
+          "venue": "21st International Conference on Solid-State Sensors, Actuators and Microsystems, TRANSDUCERS 2021, pp. 639–642, 2021.",
+          "doi": "10.1109/Transducers50396.2021.9495491"
+        },
+        {
+          "title": "Transparent Oxide/Metal/Oxide Thin Film Heater with Integrated Resistive Temperature Sensors",
+          "authors": "N. Lovecchio, V. D. Meo, D. Caputo, A. Nascetti, A. Crescitelli, E. Esposito, G. De Cesare",
+          "venue": "IEEE Sensors Journal, vol. 21, no. 17, pp. 18847–18854, 2021.",
+          "doi": "10.1109/JSEN.2021.3090030"
+        },
+        {
+          "title": "On the Stability of Amorphous Silicon Temperature Sensors",
+          "authors": "N. Lovecchio, D. Caputo, F. Costantini, V. Di Meo, A. Nascetti, G. De Cesare",
+          "venue": "IEEE Transactions on Electron Devices, vol. 67, no. 8, pp. 3348–3354, 2020.",
+          "doi": "10.1109/TED.2020.2999391"
+        },
+        {
+          "title": "Stability of Hydrogenated Amorphous Silicon Diodes as Thin Film Temperature Sensors",
+          "authors": "N. Lovecchio, G. de Cesare, A. Nascetti, A. Buzzin, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 629, pp. 259–264, 2020.",
+          "doi": "10.1007/978-3-030-37558-4_39"
+        },
+        {
+          "title": "Equivalent Electrical Model of a-Si:H Diodes for Lab-on-Chip Technology",
+          "authors": "N. Lovecchio, A. Nascetti, G. De Cesare, D. Caputo",
+          "venue": "Proceedings - 2019 8th International Workshop on Advances in Sensors and Interfaces, IWASI 2019, pp. 75–78, 2019.",
+          "doi": "10.1109/IWASI.2019.8791286"
+        },
+        {
+          "title": "Amorphous silicon temperature sensors integrated with thin film heaters for thermal treatments of biomolecules",
+          "authors": "N. Lovecchio, D. Caputo, G. Petrucci, A. Nascetti, M. Nardecchia, F. Costantini, G. de Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 431, pp. 183–193, 2018.",
+          "doi": "10.1007/978-3-319-55077-0_25"
+        },
+        {
+          "title": "Integrated sensor based on a-Si:H photodiodes and diffused glass waveguides for biomedical applications",
+          "authors": "G. De Cesare, R. Asquini, A. Buzzin, A. d'Alessandro, A. Nascetti, D. Caputo",
+          "venue": "2017 Conference on Lasers and Electro-Optics, CLEO 2017 - Proceedings, vol. 2017-January, pp. 1–2, 2017.",
+          "doi": "10.1364/CLEO_AT.2017.ATu1A.2"
+        },
+        {
+          "title": "Thin film differential photosensor for reduction of temperature effects in lab-on-chip applications",
+          "authors": "G. De Cesare, M. Carpentiero, A. Nascetti, D. Caputo",
+          "venue": "Sensors (Switzerland), vol. 16, no. 2, 2016.",
+          "doi": "10.3390/s16020267"
+        },
+        {
+          "title": "Amorphous silicon p-i-n structure acting as light and temperature sensor",
+          "authors": "G. De Cesare, A. Nascetti, D. Caputo",
+          "venue": "Sensors (Switzerland), vol. 15, no. 6, pp. 12260–12272, 2015.",
+          "doi": "10.3390/s150612260"
+        },
+        {
+          "title": "Array of differential photodiodes for thermal effects minimization in biomolecular analysis",
+          "authors": "M. Carpentiero, D. Caputo, J. Gambino, N. Lovecchio, G. De Cesare, A. Nascetti",
+          "venue": "Proceedings - 2015 6th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2015, pp. 17–20, 2015.",
+          "doi": "10.1109/IWASI.2015.7184941"
+        },
+        {
+          "title": "Design and experimental characterization of thin film heaters on glass substrate for Lab-on-Chip applications",
+          "authors": "A. Scorzoni, D. Caputo, G. Petrucci, P. Placidi, S. Zampolli, G. De Cesare, M. Tavernelli, A. Nascetti",
+          "venue": "Sensors and Actuators, A: Physical, vol. 229, pp. 203–210, 2015.",
+          "doi": "10.1016/j.sna.2015.03.011"
+        },
+        {
+          "title": "On-chip detection performed by amorphous silicon balanced photosensor for lab-on chip application",
+          "authors": "G. de Cesare, A. Nascetti, R. Scipinotti, A. Zahra, D. Caputo",
+          "venue": "Sensing and Bio-Sensing Research, vol. 3, pp. 53–58, 2015.",
+          "doi": "10.1016/j.sbsr.2014.12.005"
+        },
+        {
+          "title": "Simultaneous measurement of light and temperature by a single amorphous silicon sensor",
+          "authors": "G. De Cesare, D. Caputo, A. Nascetti",
+          "venue": "Proceedings - 2015 6th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2015, pp. 288–292, 2015.",
+          "doi": "10.1109/IWASI.2015.7184971"
+        },
+        {
+          "title": "Sophie: A general purpose sub-picoamps current readout electronics",
+          "authors": "A. Nascetti, G. Colonia, D. Caputo, G. De Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 319, pp. 285–289, 2015.",
+          "doi": "10.1007/978-3-319-09617-9_50"
+        },
+        {
+          "title": "Thermal characterization of thin film heater for lab-on-chip application",
+          "authors": "G. Petrucci, D. Caputo, A. Nascetti, N. Lovecchio, E. Parisi, S. Alameddine, G. de Cesare",
+          "venue": "Proceedings of the 2015 18th AISEM Annual Conference, AISEM 2015, 2015.",
+          "doi": "10.1109/AISEM.2015.7066835"
+        },
+        {
+          "title": "Thermal control system based on thin film heaters and amorphous silicon diodes",
+          "authors": "N. Lovecchio, G. Petrucci, D. Caputo, S. Alameddine, M. Carpentiero, L. Martini, E. Parisi, G. De Cesare, A. Nascetti",
+          "venue": "Proceedings - 2015 6th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2015, pp. 277–282, 2015.",
+          "doi": "10.1109/IWASI.2015.7184977"
+        },
+        {
+          "title": "A prototype hybrid pixel detector ASIC for the CLIC experiment",
+          "authors": "P. Valerio, J. Alozy, S. Arfaoui, R. Ballabriga, M. Benoit, S. Bonacini, M. Campbell, D. Dannheim, M. De Gaspari, D. Felici, S. Kulis, X. Llopart, A. Nascetti, T. Poikela, W. S. Wong",
+          "venue": "Journal of Instrumentation, vol. 9, no. 1, 2014.",
+          "doi": "10.1088/1748-0221/9/01/C01012"
+        },
+        {
+          "title": "Improvement of the thermal resistance of thin film heaters on glass substrate for lab-on-chip applications",
+          "authors": "A. Scorzoni, M. Tavernelli, P. Placidi, P. Valigi, S. Zampolli, D. Caputo, G. Petrucci, A. Nascetti",
+          "venue": "Procedia Engineering, vol. 87, pp. 959–962, 2014.",
+          "doi": "10.1016/j.proeng.2014.11.316"
+        },
+        {
+          "title": "Multi-channel very-low-noise current acquisition system with on-board voltage supply for sensor biasing and readout",
+          "authors": "A. Nascetti, G. Colonia, D. Caputo, M. Tavernelli, P. Placidi, A. Scorzoni, G. De Cesare",
+          "venue": "Procedia Engineering, vol. 87, pp. 1577–1580, 2014.",
+          "doi": "10.1016/j.proeng.2014.11.602"
+        },
+        {
+          "title": "Thermal characterization of a thin film heater on glass substrate for lab-on-chip applications",
+          "authors": "A. Scorzoni, M. Tavernelli, P. Placidi, P. Valigi, D. Caputo, G. De Cesare, G. Petrucci, A. Nascetti",
+          "venue": "Conference Record - IEEE Instrumentation and Measurement Technology Conference, pp. 1089–1094, 2014.",
+          "doi": "10.1109/I2MTC.2014.6860910"
+        },
+        {
+          "title": "Thin film device for background photocurrent rejection in biomolecular analysis systems",
+          "authors": "D. Caputo, G. De Cesare, R. Scipinotti, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 268 LNEE, pp. 281–285, 2014.",
+          "doi": "10.1007/978-3-319-00684-0_54"
+        },
+        {
+          "title": "Amorphous silicon balanced photodiode for microfluidic applications",
+          "authors": "D. Caputo, G. De Cesare, A. Nascetti, R. Scipinotti",
+          "venue": "Proceedings of SPIE - The International Society for Optical Engineering, vol. 8774, 2013.",
+          "doi": "10.1117/12.2017420"
+        },
+        {
+          "title": "Fractional charge packet counting with constant relative resolution",
+          "authors": "A. Nascetti",
+          "venue": "International Journal of Circuit Theory and Applications, vol. 40, no. 2, pp. 175–187, 2012.",
+          "doi": "10.1002/cta.714"
+        },
+        {
+          "title": "Monitoring of temperature distribution in a thin film heater by an array of a-Si:H temperature sensors",
+          "authors": "D. Caputo, G. De Cesare, M. Nardini, A. Nascetti, R. Scipinotti",
+          "venue": "IEEE Sensors Journal, vol. 12, no. 5, pp. 1209–1213, 2012.",
+          "doi": "10.1109/JSEN.2011.2167506"
+        },
+        {
+          "title": "Design of pixel electronics based on asynchronous self-reset approach with floating-point output representation for high dynamic range imagers",
+          "authors": "A. Nascetti, P. Valerio",
+          "venue": "Journal of Instrumentation, vol. 6, no. 1, 2011.",
+          "doi": "10.1088/1748-0221/6/01/C01070"
+        },
+        {
+          "title": "High dynamic range current-to-digital readout electronics for lab-on-chip applications",
+          "authors": "A. Nascetti, M. Truglio, P. Valerio, D. Caputo, G. Decesare",
+          "venue": "Proceedings of the 4th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2011, pp. 77–81, 2011.",
+          "doi": "10.1109/IWASI.2011.6004691"
+        },
+        {
+          "title": "Use of fractional packet counting for high dynamic range imaging applications",
+          "authors": "A. Nascetti, P. Valerio",
+          "venue": "Nuclear Instruments and Methods in Physics Research, Section A: Accelerators, Spectrometers, Detectors and Associated Equipment, vol. 648, no. SUPPL. 1, pp. S146–S149, 2011.",
+          "doi": "10.1016/j.nima.2010.12.060"
+        },
+        {
+          "title": "A-Si:H temperature sensor integrated in a thin film heater",
+          "authors": "D. Caputo, G. De Cesare, A. Nascetti, R. Scipintti",
+          "venue": "Physica Status Solidi (A) Applications and Materials Science, vol. 207, no. 3, pp. 708–711, 2010.",
+          "doi": "10.1002/pssa.200982719"
+        },
+        {
+          "title": "Characterization of the common mode rejection ratio of amorphous silicon balanced photodiode",
+          "authors": "D. Caputo, G. De Cesare, A. Nascetti, M. Tucci",
+          "venue": "Physica Status Solidi (C) Current Topics in Solid State Physics, vol. 7, no. 3-4, pp. 1164–1167, 2010.",
+          "doi": "10.1002/pssc.200982780"
+        },
+        {
+          "title": "Detection system based on a novel large area hybrid detector",
+          "authors": "A. Nascetti, P. Valerio, D. Caputo, G. De Cesare",
+          "venue": "Microelectronics Journal, vol. 41, no. 11, pp. 752–757, 2010.",
+          "doi": "10.1016/j.mejo.2010.04.015"
+        }
+      ]
+    },
+    {
+      "title": "Lab-on-Chip for Space Applications",
+      "items": [
+        {
+          "title": "A CubeSat-Compatible Optothermal Sensing Platform for Biofilm Fluorescence Monitoring",
+          "authors": "G. Petrucci, N. Lovecchio, L. Nardi, P. Abbasrezaee, V. S. S. S. Emani, S. Sriramoju, V. Omrani, Z. Mazidi, P. Granello, F. Cappelli, D. Caputo, M. Mirasoli, A. Nascetti",
+          "venue": "IEEE Sensors Journal, Early Access, 2026.",
+          "doi": "10.1109/JSEN.2026.3734110"
+        },
+        {
+          "title": "Modular lab-on-chip platform with integrated a-Si:H sensors for real-time bioluminescence monitoring in bioreactors under microgravity conditions",
+          "authors": "L. Nardi, D. Jonker, V. Omrani, P. Abbasrezaee, S. Sriramoju, E. V. S. S. Sankam, D. Caputo, N. Lovecchio, G. Petrucci, A. Di Serafino, F. Costantini, D. Calabria, E. Lazzarini, H. Gardeniers, M. Mirasoli, A. Nascetti",
+          "venue": "Scientific Reports, vol. 16, no. 1, 2026.",
+          "doi": "10.1038/s41598-026-55250-0"
+        },
+        {
+          "title": "Advancing In-Flight Medical Diagnostics: The APHRODITE Lab-On-Chip System for Biomarker Analysis Abroad the International Space Station",
+          "authors": "P. Abbasrezaee, N. Maipan Davis, L. Nardi, T. De Albuquerque, D. Caputo, N. Lovecchio, R. Shariati Pour, M. Zangheri, A. Emamiamin, D. Calabria, M. Guardigli, M. Balsamo, E. Carrubba, A. Tenaglia, M. Ghiozzi, M. Ceccarelli, L. Popova, M. Crisconio, A. Donati, A. Nascetti, M. Mirasoli",
+          "venue": "Proceedings of SPIE - The International Society for Optical Engineering, vol. 13546, 2025.",
+          "doi": "10.1117/12.3062776"
+        },
+        {
+          "title": "Characterization of a Lab-on-Chip for Dual Analyte Assay in Space Missions",
+          "authors": "L. Nardi, N. M. Davis, P. Abbasrezaee, T. B. de Albuquerque, N. Lovecchio, D. Caputo, G. de Cesare, S. R. S. Pour, M. Zangheri, A. Emamiamin, D. Calabria, M. Guardigli, M. Balsamo, E. Carrubba, F. Carubia, M. Ceccarelli, M. Ghiozzi, L. Popova, A. Tenaglia, M. Crisconio, A. Donati, A. Nascetti, M. Mirasoli",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1334, pp. 32–40, 2025.",
+          "doi": "10.1007/978-3-031-82076-2_5"
+        },
+        {
+          "title": "On-Chip Micro-incubator for Studying Cell Cultures in Space",
+          "authors": "N. M. Davis, L. Nardi, P. Abbasrezae, T. B. De Albuquerque, D. Caputo, N. Lovecchio, F. Costantini, G. de Cesare, D. Calabria, M. Zangheri, A. Pace, E. Lazzarini, M. M. Calabretta, M. Guardigli, E. Michelini, F. Lorenzini, L. Popova, M. Balsamo, C. M. Martella, G. Di Stefano, D. Jonker, A. Donati, D. Billi, H. Gardeniers, M. Caselle, M. Mirasoli, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1334, pp. 41–47, 2025.",
+          "doi": "10.1007/978-3-031-82076-2_6"
+        },
+        {
+          "title": "Optimization of Thin Film Heaters for Spatial Polymerase Chain Reaction",
+          "authors": "M. Baldini, G. Petrucci, F. Cappelli, A. Nascetti, F. Costantini, G. de Cesare, D. Caputo, N. Lovecchio",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1497 LNEE, pp. 197–202, 2025.",
+          "doi": "10.1007/978-3-032-08271-8_31"
+        },
+        {
+          "title": "Validation of On-Chip Bioluminescence Detection for Radiation-Stressed Genetically Engineered E. Coli",
+          "authors": "L. Nardi, C. M. Martella, P. Abbasrezae, T. B. De Albuquerque, D. Caputo, N. Lovecchio, G. Petrucci, F. Costantini, G. de Cesare, D. Billi, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 1497 LNEE, pp. 311–315, 2025.",
+          "doi": "10.1007/978-3-032-08271-8_49"
+        },
+        {
+          "title": "APHRODITE: A Compact Lab-on-Chip Biosensor for the Real-Time Analysis of Salivary Biomarkers in Space Missions",
+          "authors": "L. Nardi, N. M. Davis, S. Sansolini, T. Baratto de Albuquerque, M. Laarraj, D. Caputo, G. de Cesare, S. R. Shariati Pour, M. Zangheri, D. Calabria, M. Guardigli, M. Balsamo, E. Carrubba, F. Carubia, M. Ceccarelli, M. Ghiozzi, L. Popova, A. Tenaglia, M. Crisconio, A. Donati, A. Nascetti, M. Mirasoli",
+          "venue": "Biosensors, vol. 14, no. 2, 2024.",
+          "doi": "10.3390/bios14020072"
+        },
+        {
+          "title": "BESIDES (BiomolEcular SIgnature DEtection System): a lab-on-chip-based analytical platform for life biomarkers detection in astrobiology investigations",
+          "authors": "M. Mirasoli, L. Anfossi, A. Nascetti, L. Popova, M. Balsamo, A. Donati, M. Guardigli, M. Zangheri, D. Calabria, S. R. S. Pour, A. Emamiamin, C. Baggiani, F. Di Nardo, S. Cavalera, D. Caputo, G. de Cesare, N. Lovecchio, N. M. Davis, L. Nardi, P. Abbasrezaee, S. Perilli, L. Parca, A. Norfini",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 1A, pp. 560–565, 2024.",
+          "doi": "10.52202/078357-0065"
+        },
+        {
+          "title": "AstroBio CubeSat: On-Ground Validation of Lab-on-Chip Based Astrobiology Experiments",
+          "authors": "D. Paglialunga, L. Iannascoli, D. Calabria, I. Trozzi, E. Marchegiani, M. Zangheri, M. Guardigli, M. Mirasoli, J. R. Brucato, A. Meneghin, S. Carletta, G. Impresario, D. Caputo, G. de Cesare, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 918 LNEE, pp. 14–20, 2023.",
+          "doi": "10.1007/978-3-031-08136-1_3"
+        },
+        {
+          "title": "AstroBio-CubeSat: A lab-in-space for chemiluminescence-based astrobiology experiments",
+          "authors": "D. Calabria, I. Trozzi, E. Lazzarini, A. Pace, M. Zangheri, L. Iannascoli, N. Maipan Davis, S. S. Gosikere Matadha, T. Baratto De Albuquerque, S. Pirrotta, M. Del Bianco, G. Impresario, L. Popova, N. Lovecchio, G. de Cesare, D. Caputo, J. Brucato, A. Nascetti, M. Guardigli, M. Mirasoli",
+          "venue": "Biosensors and Bioelectronics, vol. 226, 2023.",
+          "doi": "10.1016/j.bios.2023.115110"
+        },
+        {
+          "title": "Biomolecular Monitoring Tool Based on Lab-on-Chip for Virus Detection",
+          "authors": "F. Costantini, N. Lovecchio, M. Nandimandalam, A. Manglli, F. Faggioli, M. Biasin, C. Manetti, P. F. Roversi, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Biosensors, vol. 13, no. 5, 2023.",
+          "doi": "10.3390/bios13050544"
+        },
+        {
+          "title": "Characterization of Temperature Distribution in Microfluidic Chip for DNA Amplification",
+          "authors": "N. Lovecchio, F. Costantini, M. Orsatti, L. Iannascoli, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 999, pp. 22–27, 2023.",
+          "doi": "10.1007/978-3-031-25706-3_4"
+        },
+        {
+          "title": "In-orbit Characterization of a Lab-on-Chip Payload with Integrated Thin-Film Photosensors for Chemiluminescent Immunoassays aboard the AstroBio CubeSat Mission",
+          "authors": "A. Nascetti, S. Carletta, L. Schirone, D. Caputo, N. Lovecchio, G. De Cesare, N. M. Davis, T. B. D. Albuquerque, P. Granello, L. Iannascoli, S. Sansolini, M. Mirasoli, G. Impresario, A. Meneghin, J. R. Brucato",
+          "venue": "Proceedings - 2023 9th International Workshop on Advances in Sensors and Interfaces, IWASI 2023, pp. 246–250, 2023.",
+          "doi": "10.1109/IWASI58316.2023.10164443"
+        },
+        {
+          "title": "Integrated Hybrid Glass-Plastic Chip for Sorting and Counting of Microparticles in Biomedical Applications",
+          "authors": "A. Buzzin, L. Iannascoli, A. Evangelista, A. Veroli, M. Muzi, L. Maiolo, F. Maita, G. Ricci, A. Nascetti, D. Caputo, G. de Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 918 LNEE, pp. 39–44, 2023.",
+          "doi": "10.1007/978-3-031-08136-1_7"
+        },
+        {
+          "title": "Split aptamers immobilized on polymer brushes integrated in a lab-on-chip system based on an array of amorphous silicon photosensors: A novel sensor assay",
+          "authors": "M. Nandimandalam, F. Costantini, N. Lovecchio, L. Iannascoli, A. Nascetti, G. de Cesare, D. Caputo, C. Manetti",
+          "venue": "Materials, vol. 14, no. 23, 2021.",
+          "doi": "10.3390/ma14237210"
+        },
+        {
+          "title": "Astrobio cubesat: Enabling technologies for astrobiology research in space",
+          "authors": "L. Iannascoli, A. Nascetti, S. Carletta, L. Schirone, A. Meneghin, J. R. Brucato, D. Paglialunga, G. Poggiali, S. Pirrotta, G. Impresario, A. Sabatini, C. Pacelli, L. Anfossi, M. Mirasoli, M. Balsamo, L. Popova, A. Donati, A. Bardi, D. Caputo, G. de Cesare",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2020-October, 2020.",
+          "doi": ""
+        },
+        {
+          "title": "Micro-incubator Based on Lab-on-Glass Technology for Nanosatellite Missions",
+          "authors": "L. Iannascoli, F. Costantini, N. Lovecchio, A. Buzzin, D. Caputo, G. De Cesare, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 629, pp. 83–89, 2020.",
+          "doi": "10.1007/978-3-030-37558-4_13"
+        },
+        {
+          "title": "RNA/DNA amplification methods for the detection of bacteria and virus through an optoelectronic lab-on-chip",
+          "authors": "F. Costantini, N. Lovecchio, L. Iannascoli, V. Scala, F. Faggioli, N. Pucci, S. Loreti, G. deCesare, A. Nascetti, D. Caputo",
+          "venue": "MicroTAS 2020 - 24th International Conference on Miniaturized Systems for Chemistry and Life Sciences, pp. 1208–1209, 2020.",
+          "doi": ""
+        },
+        {
+          "title": "Design and Fabrication of Lab-on-chip for Fluorescence Detection of Ruthenium Complex",
+          "authors": "F. Costantini, N. Lovecchio, A. Nascetti, G. De Cesare, D. Caputo",
+          "venue": "Progress in Electromagnetics Research Symposium, vol. 2019-June, pp. 4187–4193, 2019.",
+          "doi": "10.1109/PIERS-Spring46901.2019.9017913"
+        },
+        {
+          "title": "Development of an Electrochemiluminescence-based Lab-on-Chip Using Thin/Thick Film Technologies",
+          "authors": "N. Lovecchio, F. Costantini, A. Nascetti, R. Petrucci, G. De Cesare, D. Caputo",
+          "venue": "Proceedings - 2019 8th International Workshop on Advances in Sensors and Interfaces, IWASI 2019, pp. 79–83, 2019.",
+          "doi": "10.1109/IWASI.2019.8791281"
+        },
+        {
+          "title": "Flexible microfluidic networks enabling rapid prototyping of novel surface chemistries in lab-on-chip",
+          "authors": "F. Costantini, L. Iannascoli, N. Lovecchio, M. Mirasoli, G. de Cesare, D. Caputo, A. Nascetti",
+          "venue": "23rd International Conference on Miniaturized Systems for Chemistry and Life Sciences, MicroTAS 2019, pp. 1266–1267, 2019.",
+          "doi": ""
+        },
+        {
+          "title": "Integrated chemiluminescence-based lab-on-chip for detection of life markers in extraterrestrial environments",
+          "authors": "A. Nascetti, M. Mirasoli, E. Marchegiani, M. Zangheri, F. Costantini, A. Porchetta, L. Iannascoli, N. Lovecchio, D. Caputo, G. de Cesare, S. Pirrotta, A. Roda",
+          "venue": "Biosensors and Bioelectronics, vol. 123, pp. 195–203, 2019.",
+          "doi": "10.1016/j.bios.2018.08.056"
+        },
+        {
+          "title": "On-chip cell-culture support and monitoring device with integrated thin-film sensors and actuators",
+          "authors": "L. Iannascoli, A. Nascetti, A. Buzzin, F. Costantini, N. Lovecchio, D. Caputo, G. de Cesare",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2019-October, 2019.",
+          "doi": ""
+        },
+        {
+          "title": "On-chip real-time monitoring of multiple displacement amplification of DNA",
+          "authors": "B. B. Bruijns, F. Costantini, N. Lovecchio, R. M. Tiggelaar, G. Di Timoteo, A. Nascetti, G. de Cesare, J. G. E. Gardeniers, D. Caputo",
+          "venue": "Sensors and Actuators, B: Chemical, vol. 293, pp. 16–22, 2019.",
+          "doi": "10.1016/j.snb.2019.04.144"
+        },
+        {
+          "title": "On-glass integration of thin film devices for monitoring of cell bioluminescence",
+          "authors": "D. Caputo, N. Lovecchio, M. Nardecchia, L. Cevenini, E. Michelini, M. Mirasoli, A. Roda, A. Buzzin, F. Costantini, A. Nascetti, G. de Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 539, pp. 45–51, 2019.",
+          "doi": "10.1007/978-3-030-04324-7_7"
+        },
+        {
+          "title": "PLEIADES: A highly integrated lab-on-chip system for the detection of life markers in extraterrestrial environments",
+          "authors": "A. Nascetti, M. Mirasoli, F. Costantini, L. Iannascoli, M. Zangheri, D. Paglialunga, A. Roda, S. Pirrotta, G. de Cesare, D. Caputo",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2019-October, 2019.",
+          "doi": ""
+        },
+        {
+          "title": "Portable optoelectronic system for monitoring enzymatic chemiluminescent reaction",
+          "authors": "F. Costantini, R. M. Tiggelaar, R. Salvio, M. Nardecchia, S. Schlautmann, C. Manetti, H. J. G. E. Gardeniers, D. Caputo, A. Nascetti, G. de Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 539, pp. 189–194, 2019.",
+          "doi": "10.1007/978-3-030-04324-7_25"
+        },
+        {
+          "title": "Thin Film Sensor Platform for on-Chip Detection of Fluorescence-Based Aptamer Assay",
+          "authors": "F. Costantini, N. Lovecchio, A. Nascetti, G. D. Cesare, D. Caputo",
+          "venue": "2019 20th International Conference on Solid-State Sensors, Actuators and Microsystems and Eurosensors XXXIII, TRANSDUCERS 2019 and EUROSENSORS XXXIII, pp. 1128–1131, 2019.",
+          "doi": "10.1109/TRANSDUCERS.2019.8808411"
+        },
+        {
+          "title": "Autonomous Microfluidic Capillary Network for on Chip Detection of Chemiluminescence",
+          "authors": "M. Nardecchia, D. Paglialunga, G. Petrucci, N. Lovecchio, F. Costantini, S. Pirrotta, G. de Cesare, D. Caputo, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 457, pp. 295–302, 2018.",
+          "doi": "10.1007/978-3-319-66802-4_37"
+        },
+        {
+          "title": "Design, fabrication and testing of a capillary microfluidic system with stop-and-go valves using EWOD technology",
+          "authors": "M. Nardecchia, P. Rodríguez Llorca, G. de Cesare, D. Caputo, N. Lovecchio, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 431, pp. 200–208, 2018.",
+          "doi": "10.1007/978-3-319-55077-0_27"
+        },
+        {
+          "title": "Enhancement in PDMS-Based Microfluidic Network for On-Chip Thermal Treatment of Biomolecules",
+          "authors": "G. Petrucci, N. Lovecchio, M. Nardecchia, C. Parrillo, F. Costantini, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 457, pp. 99–106, 2018.",
+          "doi": "10.1007/978-3-319-66802-4_14"
+        },
+        {
+          "title": "Integrated Optoelectronic Device for Detection of Fluorescent Molecules",
+          "authors": "N. Lovecchio, F. Costantini, E. Parisi, M. Nardecchia, M. Tucci, A. Nascetti, G. De Cesare, D. Caputo",
+          "venue": "IEEE Transactions on Biomedical Circuits and Systems, vol. 12, no. 6, pp. 1337–1344, 2018.",
+          "doi": "10.1109/TBCAS.2018.2880922"
+        },
+        {
+          "title": "Integrated Sensor System for DNA Amplification and Separation Based on Thin Film Technology",
+          "authors": "F. Costantini, G. Petrucci, N. Lovecchio, M. Nardecchia, A. Nascetti, G. De Cesare, L. Tedeschi, C. Domenici, A. Ruggi, P. Placidi, A. Scorzoni, D. Caputo",
+          "venue": "IEEE Transactions on Components, Packaging and Manufacturing Technology, vol. 8, no. 7, pp. 1141–1148, 2018.",
+          "doi": "10.1109/TCPMT.2018.2792907"
+        },
+        {
+          "title": "Integration of amorphous silicon photosensors with thin film interferential filter for biomolecule detection",
+          "authors": "D. Caputo, E. Parisi, A. Nascetti, M. Tucci, G. de Cesare",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 431, pp. 121–127, 2018.",
+          "doi": "10.1007/978-3-319-55077-0_16"
+        },
+        {
+          "title": "On-chip LAMP-BART reaction for viral DNA real-time bioluminescence detection",
+          "authors": "M. Mirasoli, F. Bonvicini, N. Lovecchio, G. Petrucci, M. Zangheri, D. Calabria, F. Costantini, A. Roda, G. Gallinella, D. Caputo, G. de Cesare, A. Nascetti",
+          "venue": "Sensors and Actuators, B: Chemical, vol. 262, pp. 1024–1033, 2018.",
+          "doi": "10.1016/j.snb.2018.02.086"
+        },
+        {
+          "title": "On-chip micro-incubator with integrated sensors and actuators",
+          "authors": "L. Iannascoli, M. Nardecchia, F. Costantini, S. Pirrotta, N. Lovecchio, D. Caputo, G. De Cesare, A. Nascetti",
+          "venue": "Advances in the Astronautical Sciences, vol. 163, pp. 37–44, 2018.",
+          "doi": ""
+        },
+        {
+          "title": "Optoelectronic System-on-Glass for On-Chip Detection of Fluorescence",
+          "authors": "N. Lovecchio, F. Costantini, M. Nardecchia, G. Petrucci, M. Tucci, P. Mangiapane, A. Nascetti, G. de Cesare, D. Caputo",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 457, pp. 143–149, 2018.",
+          "doi": "10.1007/978-3-319-66802-4_20"
+        },
+        {
+          "title": "An all-glass microfluidic network with integrated amorphous silicon photosensors for on-chip monitoring of enzymatic biochemical assay",
+          "authors": "F. Costantini, R. M. Tiggelaar, R. Salvio, M. Nardecchia, S. Schlautmann, C. Manetti, H. J. G. E. Gardeniers, G. de Cesare, D. Caputo, A. Nascetti",
+          "venue": "Biosensors, vol. 7, no. 4, 2017.",
+          "doi": "10.3390/bios7040058"
+        },
+        {
+          "title": "Integration of electrowetting technology inside an all-glass microfluidic network",
+          "authors": "N. Lovecchio, G. Sacco, G. Petrucci, V. Di Fiore, C. Toti, G. De Cesare, D. Caputo, M. Nardecchia, F. Costantini, A. Nascetti",
+          "venue": "Proceedings - 2017 7th International Workshop on Advances in Sensors and Interfaces, IWASI 2017, pp. 224–227, 2017.",
+          "doi": "10.1109/IWASI.2017.7974256"
+        },
+        {
+          "title": "Lab-on-glass system for DNA treatments",
+          "authors": "F. Costantini, G. Petrucci, N. Lovecchio, M. Nardecchia, V. Di Fiore, G. De Cesare, A. Nascetti, D. Caputo, A. Ruggi, L. Tedeschi, C. Domenici, P. Placidi, A. Scorzoni",
+          "venue": "Proceedings - 2017 7th International Workshop on Advances in Sensors and Interfaces, IWASI 2017, pp. 241–245, 2017.",
+          "doi": "10.1109/IWASI.2017.7974262"
+        },
+        {
+          "title": "Multifunctional System-on-Glass for Lab-on-Chip applications",
+          "authors": "G. Petrucci, D. Caputo, N. Lovecchio, F. Costantini, I. Legnini, I. Bozzoni, A. Nascetti, G. de Cesare",
+          "venue": "Biosensors and Bioelectronics, vol. 93, pp. 315–321, 2017.",
+          "doi": "10.1016/j.bios.2016.08.060"
+        },
+        {
+          "title": "Active control of autonomous capillary systems for lab-on-chip devices suitable for micro- and nano-satellites biological experiments",
+          "authors": "P. R. Llorca, M. Nardecchia, A. Nascetti",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, 2016.",
+          "doi": ""
+        },
+        {
+          "title": "Chemiluminescence lateral flow immunoassay cartridge with integrated amorphous silicon photosensors array for human serum albumin detection in urine samples",
+          "authors": "M. Zangheri, F. Di Nardo, M. Mirasoli, L. Anfossi, A. Nascetti, D. Caputo, G. De Cesare, M. Guardigli, C. Baggiani, A. Roda",
+          "venue": "Analytical and Bioanalytical Chemistry, vol. 408, no. 30, pp. 8869–8879, 2016.",
+          "doi": "10.1007/s00216-016-9991-0"
+        },
+        {
+          "title": "Highly miniaturized system for on-chip detection of DNA",
+          "authors": "D. Caputo, F. Costantini, N. Lovecchio, V. Viri, M. Tucci, P. Mangiapane, A. Ruggi, G. Petrucci, A. Nascetti, G. De Cesare",
+          "venue": "20th International Conference on Miniaturized Systems for Chemistry and Life Sciences, MicroTAS 2016, pp. 1234–1235, 2016.",
+          "doi": ""
+        },
+        {
+          "title": "Integration of Amorphous Silicon Balanced Photodiodes and Thin Film Heaters for Biosensing Application",
+          "authors": "D. Caputo, E. Parisi, A. Nascetti, M. Mirasoli, M. Nardecchia, N. Lovecchio, G. Petrucci, F. Costantini, A. Roda, G. De Cesare",
+          "venue": "Procedia Engineering, vol. 168, pp. 1434–1437, 2016.",
+          "doi": "10.1016/j.proeng.2016.11.408"
+        },
+        {
+          "title": "Integration of Capillary and EWOD Technologies for Autonomous and Low-power Consumption Micro-analytical Systems",
+          "authors": "M. Nardecchia, E. Bellini, P. R. Llorca, D. Caprini, N. Lovecchio, G. Petrucci, D. Caputo, G. De Cesare, A. Nascetti",
+          "venue": "Procedia Engineering, vol. 168, pp. 1370–1373, 2016.",
+          "doi": "10.1016/j.proeng.2016.11.380"
+        },
+        {
+          "title": "Microfluidic cartridge with integrated array of amorphous silicon photosensors for chemiluminescence detection of viral DNA",
+          "authors": "M. Zangheri, M. Mirasoli, A. Nascetti, D. Caputo, F. Bonvicini, G. Gallinella, G. de Cesare, A. Roda",
+          "venue": "Sensing and Bio-Sensing Research, vol. 7, pp. 127–132, 2016.",
+          "doi": "10.1016/j.sbsr.2016.01.007"
+        },
+        {
+          "title": "Technologies for autonomous integrated lab-on-chip systems for space missions",
+          "authors": "A. Nascetti, D. Caputo, R. Scipinotti, G. de Cesare",
+          "venue": "Acta Astronautica, vol. 128, pp. 401–408, 2016.",
+          "doi": "10.1016/j.actaastro.2016.07.036"
+        },
+        {
+          "title": "2-D digital microfluidic system for droplet handling using Printed Circuit Board technology",
+          "authors": "M. Nardecchia, N. Lovecchio, P. Rodriguez Llorca, D. Caputo, G. De Cesare, A. Nascetti",
+          "venue": "Proceedings of the 2015 18th AISEM Annual Conference, AISEM 2015, 2015.",
+          "doi": "10.1109/AISEM.2015.7066838"
+        },
+        {
+          "title": "Amorphous silicon photosensors integrated in microfluidic structures as a technological demonstrator of a true Lab-on-Chip system",
+          "authors": "D. Caputo, A. de Angelis, N. Lovecchio, A. Nascetti, R. Scipinotti, G. de Cesare",
+          "venue": "Sensing and Bio-Sensing Research, vol. 3, pp. 98–104, 2015.",
+          "doi": "10.1016/j.sbsr.2014.10.010"
+        },
+        {
+          "title": "Design and fabrication of microfluidics system integrated with temperature actuated microvalve",
+          "authors": "A. Zahra, R. Scipinotti, D. Caputo, A. Nascetti, G. De Cesare",
+          "venue": "Sensors and Actuators, A: Physical, vol. 236, pp. 206–213, 2015.",
+          "doi": "10.1016/j.sna.2015.10.050"
+        },
+        {
+          "title": "Drop position sensing in digital microfluidics based on capacitance measurement",
+          "authors": "N. Lovecchio, D. Caputo, A. Nascetti, G. Petrucci, M. Carpentiero, G. De Cesare, A. Zahra",
+          "venue": "Proceedings of the 2015 18th AISEM Annual Conference, AISEM 2015, 2015.",
+          "doi": "10.1109/AISEM.2015.7066850"
+        },
+        {
+          "title": "Lab-on-chip system combining a microfluidic-ELISA with an array of amorphous silicon photosensors for the detection of celiac disease epitopes",
+          "authors": "F. Costantini, C. Sberna, G. Petrucci, C. Manetti, G. de Cesare, A. Nascetti, D. Caputo",
+          "venue": "Sensing and Bio-Sensing Research, vol. 6, pp. 51–58, 2015.",
+          "doi": "10.1016/j.sbsr.2015.11.003"
+        },
+        {
+          "title": "Rapid prototyping of glass microfluidic chips based on autonomous capillary networks for physiological solutions",
+          "authors": "D. Caprini, A. Nascetti, G. Petrucci, D. Caputo, G. De Cesare",
+          "venue": "Proceedings of the 2015 18th AISEM Annual Conference, AISEM 2015, 2015.",
+          "doi": "10.1109/AISEM.2015.7066839"
+        },
+        {
+          "title": "Thermally actuated microfluidic system for lab on chip applications",
+          "authors": "A. Zahra, D. Caputo, A. Nascetti, G. Petrucci, N. Lovecchio, R. Scipinotti, G. De Cesare",
+          "venue": "Proceedings of the 2015 18th AISEM Annual Conference, AISEM 2015, 2015.",
+          "doi": "10.1109/AISEM.2015.7066845"
+        },
+        {
+          "title": "Accurate analog temperature control of a thin film microheater on glass substrate for lab-on-chip applications",
+          "authors": "A. Scorzoni, M. Tavernelli, P. Placidi, P. Valigi, A. Nascetti",
+          "venue": "Proceedings of IEEE Sensors, vol. 2014-December, no. December, pp. 1216–1219, 2014.",
+          "doi": "10.1109/ICSENS.2014.6985228"
+        },
+        {
+          "title": "Amorphous silicon photosensors for on-chip detection in digital microfluidic system",
+          "authors": "D. Caputo, G. De Cesare, A. Nascetti, R. Scipinotti",
+          "venue": "Sensors and Actuators, A: Physical, vol. 216, pp. 1–6, 2014.",
+          "doi": "10.1016/j.sna.2014.05.007"
+        },
+        {
+          "title": "Chemiluminescence-based micro-total-analysis system with amorphous silicon photodiodes",
+          "authors": "D. Caputo, G. De Cesare, R. Scipinotti, M. Mirasoli, A. Roda, M. Zangheri, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 268 LNEE, pp. 207–211, 2014.",
+          "doi": "10.1007/978-3-319-00684-0_39"
+        },
+        {
+          "title": "Microfluidic chips with integrated amorphous silicon sensors for point-of-care testing",
+          "authors": "F. Costantini, A. Nascetti, G. Petrucci, C. Sberna, C. Manetti, D. Caputo, G. De Cesare",
+          "venue": "18th International Conference on Miniaturized Systems for Chemistry and Life Sciences, MicroTAS 2014, pp. 2053–2055, 2014.",
+          "doi": ""
+        },
+        {
+          "title": "Multiwell cartridge with integrated array of amorphous silicon photosensors for chemiluminescence detection: Development, characterization and comparison with cooled-CCD luminograph",
+          "authors": "M. Mirasoli, A. Nascetti, D. Caputo, M. Zangheri, R. Scipinotti, L. Cevenini, G. De Cesare, A. Roda",
+          "venue": "Analytical and Bioanalytical Chemistry, vol. 406, no. 23, pp. 5645–5656, 2014.",
+          "doi": "10.1007/s00216-014-7971-9"
+        },
+        {
+          "title": "On-chip detection of multiple serum antibodies against epitopes of celiac disease by an array of amorphous silicon sensors",
+          "authors": "F. Costantini, A. Nascetti, R. Scipinotti, F. Domenici, S. Sennato, L. Gazza, F. Bordi, N. Pogna, C. Manetti, D. Caputo, G. De Cesare",
+          "venue": "RSC Advances, vol. 4, no. 4, pp. 2073–2080, 2014.",
+          "doi": "10.1039/c3ra46058d"
+        },
+        {
+          "title": "On-chip diagnosis of celiac disease by an amorphous silicon chemiluminescence detector",
+          "authors": "D. Caputo, G. De Cesare, R. Scipinotti, N. Stasio, F. Costantini, C. Manetti, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 268 LNEE, pp. 183–187, 2014.",
+          "doi": "10.1007/978-3-319-00684-0_35"
+        },
+        {
+          "title": "Polydimethylsiloxane material as hydrophobic and insulating layer in electrowetting-on-dielectric systems",
+          "authors": "D. Caputo, G. De Cesare, N. Lo Vecchio, A. Nascetti, E. Parisi, R. Scipinotti",
+          "venue": "Microelectronics Journal, vol. 45, no. 12, pp. 1684–1690, 2014.",
+          "doi": "10.1016/j.mejo.2014.05.016"
+        },
+        {
+          "title": "Thermally actuated microfluidic system for polymerase chain reaction applications",
+          "authors": "D. Caputo, G. De Cesare, A. De Pastina, P. Romano, R. Scipinotti, N. Stasio, A. Nascetti",
+          "venue": "Lecture Notes in Electrical Engineering, vol. 268 LNEE, pp. 23–27, 2014.",
+          "doi": "10.1007/978-3-319-00684-0_5"
+        },
+        {
+          "title": "Electrowetting-on-dielectric system based on polydimethylsiloxane",
+          "authors": "D. Caputo, G. De Cesare, N. Lovecchio, R. Scipinotti, A. Nascetti",
+          "venue": "Proceedings of the 2013 5th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2013, pp. 99–103, 2013.",
+          "doi": "10.1109/IWASI.2013.6576078"
+        },
+        {
+          "title": "Microfluidic chip with integrated a-Si:H photodiodes for chemiluminescence-based bioassays",
+          "authors": "D. Caputo, G. De Cesare, L. S. Dolci, M. Mirasoli, A. Nascetti, A. Roda, R. Scipinotti",
+          "venue": "IEEE Sensors Journal, vol. 13, no. 7, pp. 2595–2602, 2013.",
+          "doi": "10.1109/JSEN.2013.2256889"
+        },
+        {
+          "title": "Performances of amorphous silicon photodiodes integrated in chemiluminescence based µ-TAS",
+          "authors": "D. Caputo, M. Nardini, R. Scipinotti, G. De Cesare, M. Mirasoli, M. Zangheri, A. Roda, A. Nascetti",
+          "venue": "Proceedings of SPIE - The International Society for Optical Engineering, vol. 8774, 2013.",
+          "doi": "10.1117/12.2017370"
+        },
+        {
+          "title": "Modeling of the photo-response of a smart thin layer chromatography system",
+          "authors": "D. Caputo, G. De Cesare, M. Nardini, A. Nascetti, R. Scipinotti",
+          "venue": "Proceedings of the 4th IEEE International Workshop on Advances in Sensors and Interfaces, IWASI 2011, pp. 208–211, 2011.",
+          "doi": "10.1109/IWASI.2011.6004719"
+        }
+      ]
+    },
+    {
+      "title": "Embedded Systems for Small Satellites",
+      "items": [
+        {
+          "title": "Mission Design and Enabling Technologies for a LEO-to-MEO Dual-Phase CubeSat Mission: The BOREALIS Platform",
+          "authors": "L. Nardi, F. Curti, S. Carletta, P. Abbasrezaee, L. T. Contessa, A. Di Serafino, V. Omrani, D. Caputo, G. Palmerini, N. Lovecchio, S. Sriramoju, V. S. Siva Sankaram Emani, N. Burgio, G. Petrucci, R. Mazzotti, M. Mirasoli, F. Lorenzini, M. Mergé, A. Nascetti",
+          "venue": "Materials Research Proceedings, vol. 69, pp. 930–935, 2026.",
+          "doi": "10.21741/9781644904251-164"
+        },
+        {
+          "title": "Efficient FPGA-Accelerated Convolutional Neural Networks for Cloud Detection on CubeSats",
+          "authors": "A. Cratere, M. S. Farissi, A. Carbone, M. Asciolla, M. Rizzi, F. Dell'olio, A. Nascetti, D. Spiller",
+          "venue": "IEEE Journal on Miniaturization for Air and Space Systems, vol. 6, no. 3, pp. 187–197, 2025.",
+          "doi": "10.1109/JMASS.2025.3533018"
+        },
+        {
+          "title": "Integrating Model-Based Systems Engineering into CubeSat Development: A Case Study of the BOREALIS Mission",
+          "authors": "L. Nardi, S. Carletta, P. Abbasrezaee, G. Palmerini, N. Lovecchio, N. Burgio, A. Santagata, M. Frullini, D. Calabria, M. Guardigli, E. Michelini, M. M. Calabretta, M. Zangheri, E. Lazzarini, A. Pace, M. Montalti, D. Mordini, L. Popova, S. Citraro, D. Billi, F. Lorenzini, A. Donati, M. Mirasoli, A. Nascetti",
+          "venue": "Aerospace, vol. 12, no. 3, 2025.",
+          "doi": "10.3390/aerospace12030256"
+        },
+        {
+          "title": "BOREALIS: A Multidisciplinary CubeSat Mission to Investigate Biofilm Radioprotection and Particle Interaction in Space",
+          "authors": "L. Nardi, P. Abbasrezaee, S. Carletta, M. N. Davis, G. B. Palmerini, N. Lovecchio, N. Burgio, D. Calabria, M. Guardigli, E. Michelini, M. M. Calabretta, E. Lazzarini, M. Zangheri, M. Montalti, D. Mordini, L. Popova, M. Balsamo, F. Lorenzini, A. Donati, A. Nascetti, M. Mirasoli, S. Natalucci, M. Albano, D. Urban, R. Lorusso, F. Evangelisti",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2-B, pp. 1038–1049, 2024.",
+          "doi": "10.52202/078365-0117"
+        },
+        {
+          "title": "A nanosatellite operating in the Van Allen belt: The lessons learned from the AstroBio CubeSat mission",
+          "authors": "S. Carletta, A. Nascetti, T. B. de Albuquerque, L. Iannascoli, N. M. Davis, L. Schirone, M. Parisse, D. Paglialunga, M. Mirasoli, D. Caputo, G. de Cesare, A. Meneghin, J. R. Brucato, N. Burgio, G. Impresario, S. Pirrotta",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2023-October, 2023.",
+          "doi": ""
+        },
+        {
+          "title": "In-Flight Validation of End-Of-Life Optimized Triple Junction Solar Cells Onboard ASTROBIO Cubesat",
+          "authors": "L. Schirone, P. Granello, M. Ferrara, M. Avoli, D. Imperatori, N. M. Davis, L. Iannascoli, A. Nascetti, S. Carletta, C. Paris, E. Greco, R. Campesato",
+          "venue": "Conference Record of the IEEE Photovoltaic Specialists Conference, 2023.",
+          "doi": "10.1109/PVSC48320.2023.10359757"
+        },
+        {
+          "title": "Characterization and Testing of the Passive Magnetic Attitude Control System for the 3U AstroBio CubeSat",
+          "authors": "S. Carletta, A. Nascetti, S. S. Gosikere Matadha, L. Iannascoli, T. Baratto de Albuquerque, N. Maipan Davis, L. Schirone, G. Impresario, S. Pirrotta, J. R. Brucato",
+          "venue": "Aerospace, vol. 9, no. 11, 2022.",
+          "doi": "10.3390/aerospace9110723"
+        },
+        {
+          "title": "Modelling the interaction of the Astro Bio Cube Sat with the Van Allen's Belt radiative field using Monte Carlo transport codes",
+          "authors": "N. Burgio, L. Cretara, M. Corcione, M. Frullini, L. Iannascoli, A. Nascetti, A. Santagata, G. Palmerini, A. Quintino, J. R. Brucato, A. Meneghin, D. Paglialunga",
+          "venue": "Radiation Detection Technology and Methods, vol. 6, no. 2, pp. 262–279, 2022.",
+          "doi": "10.1007/s41605-022-00321-9"
+        },
+        {
+          "title": "Implementation and testing of a passive magnetic attitude control system for the 3U AstroBio CubeSat orbiting in the Van Alllen belt",
+          "authors": "S. Carletta, S. S. Gosikerematadha, S. V. Ramesh, L. Iannascoli, D. Pagialunga, A. Nascetti, L. Schirone",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. C1, 2021.",
+          "doi": ""
+        },
+        {
+          "title": "An fpga-based risc-v computer architecture orbital laboratory on a pocketqube satellite",
+          "authors": "L. Blasi, F. Vigli, S. M. Farissi, A. Mastrandrea, F. Menichelli, A. Nascetti, M. Olivieri",
+          "venue": "Advances in the Astronautical Sciences, vol. 173, pp. 587–593, 2020.",
+          "doi": ""
+        },
+        {
+          "title": "Astrobio cubesat: A nanosatellite for astrobiology experiments in space",
+          "authors": "A. Meneghin, J. R. Brucato, D. Paglialunga, A. Nascetti, G. Fiacco, S. Pirrotta, N. Odogoudra, S. Carletta, L. Schirone, P. Granello, M. Ferrara, P. Teofilatto, S. Massaioli, C. Paris, M. Parisse, L. Iannascoli, D. Caputo, G. De Cesare, M. Mirasoli, M. Zangheri, L. Anfossi, L. Popova",
+          "venue": "Advances in the Astronautical Sciences, vol. 173, pp. 197–205, 2020.",
+          "doi": ""
+        },
+        {
+          "title": "Design and hardware-in-the-loop test of an active magnetic detumbling and pointing control based only on three-axis magnetometer data",
+          "authors": "M. S. Farissi, S. Carletta, A. Nascetti",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 2019-October, 2019.",
+          "doi": ""
+        },
+        {
+          "title": "Implementation and hardware-in-the-loop simulation of a magnetic detumbling and pointing control based on three-axis magnetometer data",
+          "authors": "M. S. Farissi, S. Carletta, A. Nascetti, P. Teofilatto",
+          "venue": "Aerospace, vol. 6, no. 12, 2019.",
+          "doi": "10.3390/aerospace6120133"
+        },
+        {
+          "title": "GAUSS T&C radios for microsatellites",
+          "authors": "A. C. Rodríguez, M. Truglio, F. Graziani, S. Paiano, A. Nascetti",
+          "venue": "Advances in the Astronautical Sciences, vol. 163, pp. 607–616, 2018.",
+          "doi": ""
+        },
+        {
+          "title": "Reconfigurable S-Band patch antenna radiation patterns for satellite missions",
+          "authors": "E. Pittella, S. Pisa, A. Nascetti",
+          "venue": "5th IEEE International Workshop on Metrology for AeroSpace, MetroAeroSpace 2018 - Proceedings, pp. 651–656, 2018.",
+          "doi": "10.1109/MetroAeroSpace.2018.8453576"
+        },
+        {
+          "title": "Feature article: Reconfigurable S-band patch antenna system for cubesat satellites",
+          "authors": "E. Pittella, S. Pisa, M. Pontani, A. Nascetti, P. D'Atanasio, A. Zambotti, H. Hadi",
+          "venue": "IEEE Aerospace and Electronic Systems Magazine, vol. 31, no. 5, pp. 6–13, 2016.",
+          "doi": "10.1109/MAES.2016.150153"
+        },
+        {
+          "title": "Assessment of a low-cost multilayer insulation system for thermal control of nanosatellites",
+          "authors": "R. Di Roberto, C. Paris, A. Nascetti, A. Paolozzi, F. Graziani",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 9, pp. 6632–6638, 2015.",
+          "doi": ""
+        },
+        {
+          "title": "High-gain S-band patch antenna system for earth-observation CubeSat satellites",
+          "authors": "A. Nascetti, E. Pittella, P. Teofilatto, S. Pisa",
+          "venue": "IEEE Antennas and Wireless Propagation Letters, vol. 14, pp. 434–437, 2015.",
+          "doi": "10.1109/LAWP.2014.2366791"
+        },
+        {
+          "title": "Optical payload for high-resolution Earth imaging suitable for microsatellites",
+          "authors": "R. D. Roberto, A. Nascetti, A. Paolozzi, C. Paris",
+          "venue": "2015 IEEE 15th International Conference on Environment and Electrical Engineering, EEEIC 2015 - Conference Proceedings, pp. 1863–1868, 2015.",
+          "doi": "10.1109/EEEIC.2015.7165456"
+        },
+        {
+          "title": "The TIGRIsat camera A nanosatellite optical payload for detecting dust and sand storms",
+          "authors": "C. Paris, M. Parisse, A. Nascetti, R. Cica, N. A. Salman",
+          "venue": "2015 IEEE 15th International Conference on Environment and Electrical Engineering, EEEIC 2015 - Conference Proceedings, pp. 1605–1610, 2015.",
+          "doi": "10.1109/EEEIC.2015.7165411"
+        },
+        {
+          "title": "A nadir-pointing magnetic attitude control system for tigrisat nanosatellite",
+          "authors": "P. Teofilatto, P. Testani, F. Celani, A. Nascetti, M. Truglio",
+          "venue": "Proceedings of the International Astronautical Congress, IAC, vol. 6, pp. 4818–4829, 2013.",
+          "doi": ""
+        }
+      ]
+    }
   ]
 }

@@ -27,13 +27,45 @@ python3 -m http.server 8000
 | Projects and individual project pages | `data/projects.json` (page: `pages/project.html?id=aphrodite`, etc.) |
 | Laboratories (list and a page for each, with gallery) | `data/facilities.json` (page: `pages/facility.html?id=pleiades-lab`, `nanosatlab`, `ground-station`) |
 | People | `data/people.json` |
-| Selected publications | `data/publications.json` |
+| Selected publications | `data/publications.json` (format: see "Publications" below) |
 | Missions (flight heritage) | `data/heritage.json` |
 | Highlighted milestones on the Home page | `data/highlights.json` (news goes on LinkedIn) |
 | Text of Home, Research, Facilities, Join us | directly in the `.html` files |
 | Colours and fonts | `css/main.css` (variables at the top of the file) |
 
 To add a project, just add an entry to `data/projects.json`: it appears in the list automatically and gets its own page at `project.html?id=<id>`.
+
+## Publications
+
+To update the publications page, replace `data/publications.json` with a new file in this format:
+
+```json
+{
+  "_readme": "Free note on where the list comes from (not shown on the site).",
+  "fullLists": [
+    { "label": "ORCID · Augusto Nascetti", "url": "https://orcid.org/0000-0001-8138-7494" }
+  ],
+  "areas": [
+    {
+      "title": "Sensors & Microelectronics",
+      "items": [
+        {
+          "title": "Paper title",
+          "authors": "A. Author, B. Author, C. Author",
+          "venue": "Journal or conference, vol. 1, no. 2, pp. 3–4, 2026.",
+          "doi": "10.xxxx/xxxxx"
+        }
+      ]
+    }
+  ]
+}
+```
+
+- `areas`: one entry per category, shown in this order. `title` is the category heading.
+- `items`: the papers in that category, shown in this order (we use newest first).
+- `doi`: just the identifier, without `https://doi.org/`. Use `""` if there is none.
+- `url` (optional): link shown as "Scopus" when there is no DOI.
+- `fullLists`: the links in the "Full lists" box on the right.
 
 ## TODO: what we need from you
 

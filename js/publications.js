@@ -16,7 +16,8 @@ document.addEventListener('DOMContentLoaded', async function () {
           <div class="publication-title">${text(p.title)}</div>
           <div class="publication-authors">${text(p.authors)}</div>
           <div class="publication-venue">${text(p.venue)}</div>
-          ${p.doi ? `<div class="publication-links"><a class="pub-link" href="https://doi.org/${esc(p.doi)}">DOI</a></div>` : ''}
+          ${p.doi ? `<div class="publication-links"><a class="pub-link" href="https://doi.org/${esc(p.doi)}">DOI</a></div>`
+            : p.url ? `<div class="publication-links"><a class="pub-link" href="${esc(p.url)}">Scopus</a></div>` : ''}
         </div>`).join('')}</div>`).join('');
   } catch (e) {
     window.ui.showError(box, 'publications');
