@@ -23,7 +23,7 @@ python3 -m http.server 8000
 
 | What | File |
 |---|---|
-| Settings (LinkedIn, e-mail, address, TODOs visible yes/no) | `js/config.js` |
+| Settings (site address, LinkedIn, e-mail, address, theme) | `js/config.js` |
 | Projects and individual project pages | `data/projects.json` (page: `pages/project.html?id=aphrodite`, etc.) |
 | Laboratories (list and a page for each, with gallery) | `data/facilities.json` (page: `pages/facility.html?id=pleiades-lab`, `nanosatlab`, `ground-station`) |
 | People | `data/people.json` |
@@ -77,41 +77,15 @@ printf '%s' 'name.surname@uniroma1.it' | base64
 
 and write it as `"email": "b64:<result>"`. Base64 is not encryption: anyone can decode it. It only keeps the addresses away from bots that scan code for e-mail addresses.
 
-## TODO: what we need from you
+## What is still missing
 
-Everything that is missing is marked with `TODO`:
-
-- in the JSON files and in `js/config.js`, as values starting with `TODO`;
-- in the HTML files, as `<!-- TODO … -->` comments or `[TODO: …]` text.
-
-As long as `js/config.js` has `showTodos: true`, every TODO appears on the pages as a yellow label, so you can see what is missing. Before going live, set `showTodos: false`: any remaining labels will be hidden.
-
-To find them all:
-
-```bash
-grep -rn "TODO" --include=*.html --include=*.json --include=*.js .
-```
-
-The main ones:
-
-1. **Contacts**: URL of the LinkedIn page (`js/config.js`). Address and e-mail are already filled in.
-2. **Images**: all files in `assets/images/` are labelled placeholders. They must be replaced with real photos **using the same file name**, following the dimensions shown in the image, and only with the necessary rights and permissions (people, ESA/NASA photos with credits).
-3. **ANTARES logo**: the top bar needs a version without the circular lettering, which is unreadable at 40 px.
-4. **Logos**: project and laboratory logos are already in place, in `assets/images/logos/`. Still to do:
-   - `eu-funded.png`, the official "Funded by the European Union" emblem for ALCYONE, to be downloaded from the European Commission website.
-5. **Projects**: list of APHRODITE biomarkers (if publishable), periods and agreement numbers, partners, status of PLEIADES, BESIDES and WEAR-ME!, specific contribution of the Sapienza unit to ALCYONE, BOREALIS, BESIDES and WEAR-ME!, publications, funding acknowledgement statements required by ASI and the EU (for the EU, also the emblem and grant number).
-6. **People**: group members, roles, photos (with consent), alumni.
-7. **Selected publications**: verified entries only, with DOI.
-8. **Laboratories**: main photos and galleries (`assets/images/facilities/*-gallery-*.jpg`, with captions in `data/facilities.json`), list of equipment, related projects.
-9. **Ground station**: confirm what is operational before publishing technical details.
-10. **Join us**: thesis proposals, PhD calls, contact person for Erasmus and visiting researchers.
-11. **Footer**: check with the School whether the Sapienza logo or institutional wording is required.
+Everything that still has to be filled in or replaced (texts, photos, logos, checks) is listed in [TODO.md](TODO.md), with the file and field where each item goes. Nothing in that list is shown on the site: empty values are simply left out of the pages.
 
 ## Publishing
 
 Copy the folder as it is to the root of the site's domain (https://antares.scuolaingegneriaerospaziale.it/). `robots.txt` and `sitemap.xml` only work at the root of the domain.
 
-Before going live, set `showTodos: false` in `js/config.js`, so search engines do not index the yellow TODO labels.
+Before going live, check [TODO.md](TODO.md).
 
 ## Search engines
 

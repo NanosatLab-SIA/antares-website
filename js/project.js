@@ -2,7 +2,7 @@
 document.addEventListener('DOMContentLoaded', async function () {
   const root = document.getElementById('project-root');
   if (!root) return;
-  const { esc, text, isTodo, paragraphs, list, visible } = window.ui;
+  const { esc, text, paragraphs, list, visible } = window.ui;
   const dm = window.dataManager;
   const id = new URLSearchParams(window.location.search).get('id');
   try {
@@ -15,9 +15,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     window.ui.setPageMeta({ title: p.title, description: p.summary || p.tagline });
     const fact = (label, raw, html) => visible(raw) ? `<div class="fact"><div class="fact-label">${label}</div><div class="fact-value">${html || text(raw)}</div></div>` : '';
     const partners = (p.partners || []).filter(visible).map(text).join(' · ');
-    const links = Object.entries(p.links || {}).filter(([, v]) => visible(v)).map(([k, v]) => isTodo(v)
-      ? `<div>${text(v)}</div>`
-      : `<a href="${esc(v)}">${esc(k.charAt(0).toUpperCase() + k.slice(1))}</a>`).join('');
+    const links = Object.entries(p.links || {}).filter(([, v]) => visible(v))
+      .map(([k, v]) => `<a href="${esc(v)}">${esc(k.charAt(0).toUpperCase() + k.slice(1))}</a>`).join('');
     const section = (title, html) => html ? `<section class="detail-section prose"><h2>${title}</h2>${html}</section>` : '';
     const tl = (p.timeline || []).filter((t) => visible(t.text));
     const timeline = tl.length ? `<div style="border-top:1px solid var(--line)">${tl.map((t) => `<div class="timeline-row"><div class="timeline-year">${text(t.year)}</div><div>${text(t.text)}</div></div>`).join('')}</div>` : '';
@@ -31,12 +30,12 @@ document.addEventListener('DOMContentLoaded', async function () {
         <header class="page-header" style="padding-top:18px">
           <h1 class="page-title">${esc(p.title)}</h1>
           ${visible(p.fullName) ? `<div class="page-subtitle" style="font-size:15px">${text(p.fullName)}</div>` : ''}
-          <p class="lead" style="margin-top:12px">${text(p.tagline)}</p>
+          ${visible(p.tagline) ? `<p class="lead" style="margin-top:12px">${text(p.tagline)}</p>` : ''}
         </header>
         <div class="detail-layout">
           <div>
             <img class="detail-cover" src="${esc(dm.asset(p.image))}" alt="${esc(p.title)}">
-            <div class="detail-caption">${text(p.imageCaption)}</div>
+            ${visible(p.imageCaption) ? `<div class="detail-caption">${text(p.imageCaption)}</div>` : ''}
             ${section('Overview', paragraphs(p.overview))}
             ${section('Our contribution', list(p.contribution))}
             ${section('Results', paragraphs(p.results))}

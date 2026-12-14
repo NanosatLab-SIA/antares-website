@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   const box = document.getElementById('publications-container');
   const full = document.getElementById('full-lists');
   if (!box) return;
-  const { esc, text, isTodo } = window.ui;
+  const { esc, text, visible } = window.ui;
 
   // ---------- IEEE helpers ----------
   // "A. B, C. D, E. F" -> "A. B, C. D, and E. F"; two authors -> "A. B and C. D".
@@ -78,7 +78,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   try {
     const data = await window.dataManager.loadData('publications');
     if (full) {
-      full.innerHTML = data.fullLists.map((l) => isTodo(l.label) ? `<li>${text(l.label)}</li>` : `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('');
+      full.innerHTML = data.fullLists.filter((l) => visible(l.label) && visible(l.url)).map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('');
     }
 
     const all = [];

@@ -1,5 +1,5 @@
 {
-  "_readme": "People shown on pages/people.html. Photos: square images in assets/images/people/ (e.g. 600×600). Publish personal data and photos only with each person's consent. Values starting with 'TODO' are shown as markers while showTodos is true. E-mail addresses are stored base64-encoded with a 'b64:' prefix, so they are not in plain text in the repository (see README.md, 'E-mail addresses').",
+  "_readme": "People shown on pages/people.html. Photos: square images in assets/images/people/ (e.g. 600×600). Publish personal data and photos only with each person's consent. Empty values are not shown; what is still missing is listed in TODO.md. E-mail addresses are stored base64-encoded with a 'b64:' prefix, so they are not in plain text in the repository (see README.md, 'E-mail addresses').",
   "leader": {
     "name": "Prof. Augusto Nascetti",
     "title": "Group Leader · Electronics (IINF-01/A)",
@@ -14,32 +14,13 @@
   },
   "groups": [
     {
-      "title": "Researchers and Collaborators",
-      "members": [
-        {
-          "name": "TODO: name",
-          "role": "TODO: role (e.g. Researcher, Research collaborator)",
-          "interests": "TODO: research interests",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
-        },
-        {
-          "name": "TODO: name",
-          "role": "TODO: role",
-          "interests": "TODO: research interests",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
-        }
-      ]
-    },
-    {
       "title": "PhD Students",
       "members": [
         {
           "name": "Parsa Abbasrezaee",
           "role": "PhD Student",
           "email": "b64:cGFyc2EuYWJiYXNyZXphZWVAdW5pcm9tYTEuaXQ=",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -47,7 +28,15 @@
           "name": "Lorenzo Thomas Contessa",
           "role": "PhD Student",
           "email": "b64:bG9yZW56b3Rob21hcy5jb250ZXNzYUB1bmlyb21hMS5pdA==",
-          "interests": "TODO: research interests",
+          "interests": "",
+          "image": "assets/images/people/person-placeholder.jpg",
+          "links": {}
+        },
+        {
+          "name": "Michela Cutigni",
+          "role": "PhD Student",
+          "email": "b64:bWljaGVsYS5jdXRpZ25pQHVuaXJvbWExLml0",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -55,7 +44,7 @@
           "name": "Lorenzo Nardi",
           "role": "PhD Student",
           "email": "b64:bG9yZW56by5uYXJkaUB1bmlyb21hMS5pdA==",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -63,7 +52,7 @@
           "name": "Vahid Omrani",
           "role": "PhD Student",
           "email": "b64:dmFoaWQub21yYW5pQHVuaXJvbWExLml0",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -71,7 +60,7 @@
           "name": "Emanuele Pagano",
           "role": "PhD Student",
           "email": "b64:ZW1hbnVlbGUucGFnYW5vQHVuaXJvbWExLml0",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -79,7 +68,7 @@
           "name": "Giulia Petrucci",
           "role": "PhD Student",
           "email": "b64:Zy5wZXRydWNjaUB1bmlyb21hMS5pdA==",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -87,7 +76,7 @@
           "name": "Elisa Rosella",
           "role": "PhD Student",
           "email": "b64:ZWxpc2Eucm9zZWxsYUB1bmlyb21hMS5pdA==",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         }
@@ -100,7 +89,7 @@
           "name": "Venkata Sai Siva Sankaram Emani",
           "role": "Research Grant",
           "email": "b64:ZW1hbmkuMjAyMTAwOUBzdHVkZW50aS51bmlyb21hMS5pdA==",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -108,7 +97,7 @@
           "name": "Francesco Maura",
           "role": "Master Student · Research Grant",
           "email": "b64:ZnJhbmNlc2NvLm1hdXJhQHVuaXJvbWExLml0",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -116,7 +105,7 @@
           "name": "Zahra Mazidi",
           "role": "Special Master Student · Research Grant",
           "email": "b64:ei5tYXppZGk5NEBnbWFpbC5jb20=",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         },
@@ -124,7 +113,7 @@
           "name": "Sahiti Sriramoju",
           "role": "Research Grant",
           "email": "b64:c3JpcmFtb2p1LjIwMjEwMzRAc3R1ZGVudGkudW5pcm9tYTEuaXQ=",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         }
@@ -137,7 +126,7 @@
           "name": "Lorenzo Tronci",
           "role": "Master Student",
           "email": "b64:dHJvbmNpLjIxMzcyNDFAc3R1ZGVudGkudW5pcm9tYTEuaXQ=",
-          "interests": "TODO: research interests",
+          "interests": "",
           "image": "assets/images/people/person-placeholder.jpg",
           "links": {}
         }
@@ -147,6 +136,5 @@
       "title": "Alumni",
       "members": []
     }
-  ],
-  "_todo_alumni": "TODO: add alumni (name, years, current position) or remove the Alumni group above."
+  ]
 }

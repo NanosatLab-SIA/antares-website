@@ -1,5 +1,5 @@
 // ANTARES website — shared behaviour for every page:
-// theme switch (auto / light / dark), mobile navigation, TODO markers, footer contacts.
+// theme switch (auto / light / dark), mobile navigation, footer contacts.
 // Adapted from js/main.js of the "Academic Group Website Template" (MIT).
 
 (function () {
@@ -58,19 +58,13 @@
       });
     }
 
-    // TODO markers on/off
     const cfg = window.SITE_CONFIG || {};
-    document.documentElement.classList.toggle('hide-todos', !cfg.showTodos);
 
     // Contacts from config (footer and Join us page)
     document.querySelectorAll('[data-config]').forEach(function (el) {
       const key = el.getAttribute('data-config');
       const value = key === 'email' ? window.ui.email(cfg[key]) : cfg[key];
       if (!value) return;
-      if (String(value).startsWith('TODO')) {
-        el.innerHTML = window.ui.todo(value);
-        return;
-      }
       if (key === 'email') el.innerHTML = '<a href="mailto:' + window.ui.esc(value) + '">' + window.ui.esc(value) + '</a>';
       else if (key === 'linkedin') el.innerHTML = '<a href="' + window.ui.esc(value) + '">LinkedIn</a>';
       else el.textContent = value;
@@ -78,7 +72,14 @@
     document.querySelectorAll('a[data-config-href]').forEach(function (a) {
       const hrefKey = a.getAttribute('data-config-href');
       const value = hrefKey === 'email' ? window.ui.email(cfg[hrefKey]) : cfg[hrefKey];
-      if (value && !String(value).startsWith('TODO')) a.href = a.getAttribute('data-config-href') === 'email' ? 'mailto:' + value : value;
+      if (value) {
+        a.href = hrefKey === 'email' ? 'mailto:' + value : value;
+        return;
+      }
+      // No address set in js/config.js (e.g. LinkedIn): remove the link instead of pointing nowhere.
+      const parent = a.parentElement;
+      a.remove();
+      if (parent && parent.classList.contains('news-actions') && !parent.children.length) parent.remove();
     });
 
     const year = document.getElementById('year');

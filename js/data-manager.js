@@ -38,30 +38,20 @@ window.ui = {
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   },
-  isTodo(value) {
-    return typeof value === 'string' && value.trim().startsWith('TODO');
-  },
-  // A missing value: a yellow marker while SITE_CONFIG.showTodos is true, nothing once it is false.
-  todo(value) {
-    const text = String(value).replace(/^TODO:?\s*/, '');
-    return `<span class="todo">[TODO: ${window.ui.esc(text)}]</span>`;
-  },
   // E-mail address stored as 'b64:<base64>' (see README.md): decoded only when the page is shown.
-  // Plain addresses and TODO values are returned unchanged.
+  // Plain addresses are returned unchanged.
   email(value) {
     const v = String(value == null ? '' : value).trim();
     if (!v.startsWith('b64:')) return v;
     try { return atob(v.slice(4)); } catch (e) { return ''; }
   },
-  // Text value: escaped, or a TODO marker.
+  // Text value, escaped ('' for empty values).
   text(value) {
-    if (value == null || value === '') return '';
-    return window.ui.isTodo(value) ? window.ui.todo(value) : window.ui.esc(value);
+    return window.ui.visible(value) ? window.ui.esc(value) : '';
   },
-  // False for empty values, and for TODO values once showTodos is off (so empty rows and headings disappear).
+  // False for empty values, so that empty rows and headings are not shown.
   visible(value) {
-    if (value == null || value === '') return false;
-    return !(window.ui.isTodo(value) && !(window.SITE_CONFIG || {}).showTodos);
+    return value != null && String(value).trim() !== '';
   },
   // Paragraphs from an array of strings.
   paragraphs(list) {
@@ -79,7 +69,7 @@ window.ui = {
   // For pages built from ?id= (project.html, facility.html): title, description and canonical link
   // of the item shown, so that search engines index each project or lab as its own page.
   setPageMeta({ title, description }) {
-    const plain = (v) => (v && !window.ui.isTodo(v) ? String(v).trim() : '');
+    const plain = (v) => (window.ui.visible(v) ? String(v).trim() : '');
     const setMeta = (selector, attrName, attrValue, content) => {
       if (!content) return;
       let el = document.head.querySelector(selector);
