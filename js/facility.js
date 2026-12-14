@@ -34,8 +34,8 @@ document.addEventListener('DOMContentLoaded', async function () {
         </header>
         <div class="detail-layout">
           <div>
-            <img class="detail-cover" src="${esc(dm.asset(f.image))}" alt="${esc(f.name)}">
-            <div class="detail-caption">${text(f.imageCaption)}</div>
+            ${f.image ? `<img class="detail-cover" src="${esc(dm.asset(f.image))}" alt="${esc(f.name)}">
+            <div class="detail-caption">${text(f.imageCaption)}</div>` : ''}
             ${section('About the lab', paragraphs(f.overview))}
             ${section('Activities', list(f.activities))}
             ${section('Equipment', list(f.equipment))}

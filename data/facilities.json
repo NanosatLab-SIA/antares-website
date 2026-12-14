@@ -110,9 +110,9 @@
       "id": "ground-station",
       "name": "SIA Ground Station",
       "fullName": "Satellite ground station of the School of Aerospace Engineering",
-      "logo": "",
-      "image": "assets/images/facilities/ground-station.jpg",
-      "imageCaption": "TODO: caption and photo credit",
+      "logo": "assets/images/logos/ground-station.webp",
+      "image": "",
+      "imageCaption": "",
       "summary": "Satellite tracking, telemetry, telecommand, radio communications and mission operations.",
       "overview": [
         "The ground station of the School of Aerospace Engineering supports satellite tracking, radio communications with spacecraft, reception of telemetry and payload data, transmission of telecommands and in-orbit operations. It is also used for ground tests of communication systems, experiments with software-defined radio, research and training.",

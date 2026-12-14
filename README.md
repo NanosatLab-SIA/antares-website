@@ -88,8 +88,7 @@ The main ones:
 2. **Images**: all files in `assets/images/` are labelled placeholders. They must be replaced with real photos **using the same file name**, following the dimensions shown in the image, and only with the necessary rights and permissions (people, ESA/NASA photos with credits).
 3. **ANTARES logo**: the top bar needs a version without the circular lettering, which is unreadable at 40 px.
 4. **Logos**: project and laboratory logos are already in place, in `assets/images/logos/`. Still to do:
-   - `eu-funded.png`, the official "Funded by the European Union" emblem for ALCYONE, to be downloaded from the European Commission website;
-   - the ground station photo (`assets/images/facilities/ground-station.jpg`).
+   - `eu-funded.png`, the official "Funded by the European Union" emblem for ALCYONE, to be downloaded from the European Commission website.
 5. **Projects**: list of APHRODITE biomarkers (if publishable), periods and agreement numbers, partners, status of PLEIADES, BESIDES and WEAR-ME!, specific contribution of the Sapienza unit to ALCYONE, BOREALIS, BESIDES and WEAR-ME!, publications, funding acknowledgement statements required by ASI and the EU (for the EU, also the emblem and grant number).
 6. **People**: group members, roles, photos (with consent), alumni.
 7. **Selected publications**: verified entries only, with DOI.

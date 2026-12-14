@@ -63,7 +63,12 @@ body {
   line-height: 1.6;
   color: var(--text);
   background-color: var(--bg);
+  /* Footer at the bottom of the window when the page is shorter than the screen. */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
+body > main { flex: 1 0 auto; }
 h1, h2, h3, h4 { font-family: var(--font-head); color: var(--head); line-height: 1.2; }
 a { color: var(--accent); }
 a:hover { opacity: 0.85; }
