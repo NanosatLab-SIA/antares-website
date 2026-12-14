@@ -1,0 +1,161 @@
+{
+  "_readme": "Laboratories and ground station: list on pages/facilities.html, one page each on pages/facility.html?id=<id>. Values starting with TODO are shown as markers while showTodos is true in js/config.js. Publish photos only with the right to use them; photos with people need their consent.",
+  "facilities": [
+    {
+      "id": "pleiades-lab",
+      "name": "PLEIADES Lab",
+      "fullName": "Prototyping Lab for Evaluation and Integration of Analytical Devices with Embedded Sensors",
+      "logo": "assets/images/logos/pleiades-lab.webp",
+      "image": "assets/images/facilities/pleiades-lab.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "Development, prototyping, integration and characterization of microfluidic devices and lab-on-chip systems with integrated sensors and electronics.",
+      "overview": [
+        "The PLEIADES Lab is dedicated to the development, prototyping, integration and characterization of microfluidic devices and lab-on-chip systems with integrated sensors and electronics. It includes a controlled-contamination area for the preparation of experiments with microanalytical devices.",
+        "Thin-film components and part of the microfabrication are made in collaboration with the Department of Information Engineering, Electronics and Telecommunications (DIET) of Sapienza.",
+        "The lab takes its name from the ASI-funded PLEIADES project, from which part of its technology derives. The lab and the project are distinct."
+      ],
+      "activities": [
+        "Preparation and integration of microfluidic devices",
+        "Optoelectronic systems for bioanalytical applications",
+        "Preparation and execution of experiments",
+        "Implementation of analytical protocols in miniaturized devices",
+        "Characterization of device performance",
+        "Integration and verification of control and acquisition electronics",
+        "Development of autonomous laboratories for space applications"
+      ],
+      "equipment": [
+        "TODO: main equipment and instruments (e.g. controlled-contamination workbench, optical and electronic test set-ups)"
+      ],
+      "relatedProjects": [
+        "pleiades"
+      ],
+      "_todo_related": "TODO: add other projects developed in the lab",
+      "location": "School of Aerospace Engineering, Via Salaria 851, 00138 Rome",
+      "gallery": [
+        {
+          "image": "assets/images/facilities/pleiades-lab-gallery-1.jpg",
+          "alt": "PLEIADES Lab, view 1",
+          "caption": "TODO: caption for photo 1"
+        },
+        {
+          "image": "assets/images/facilities/pleiades-lab-gallery-2.jpg",
+          "alt": "PLEIADES Lab, view 2",
+          "caption": "TODO: caption for photo 2"
+        },
+        {
+          "image": "assets/images/facilities/pleiades-lab-gallery-3.jpg",
+          "alt": "PLEIADES Lab, view 3",
+          "caption": "TODO: caption for photo 3"
+        },
+        {
+          "image": "assets/images/facilities/pleiades-lab-gallery-4.jpg",
+          "alt": "PLEIADES Lab, view 4",
+          "caption": "TODO: caption for photo 4"
+        }
+      ]
+    },
+    {
+      "id": "nanosatlab",
+      "name": "NanoSatLab",
+      "fullName": "Nano-Satellite Electronics Lab",
+      "logo": "assets/images/logos/nanosatlab.webp",
+      "image": "assets/images/facilities/nanosatlab.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "Design, prototyping, integration and characterization of electronic systems for space applications.",
+      "overview": [
+        "The Nano-Satellite Electronics Lab is dedicated to the design, prototyping, integration and characterization of electronic systems for space applications, from analog, digital and mixed-signal circuits to onboard and payload computers and their software.",
+        "The lab has workstations protected against electrostatic discharge (ESD) and instruments for the design, debugging and characterization of electronic systems. It is also used for hands-on activities of students and young researchers.",
+        "The TIGRISAT CubeSat was built and tested in this lab."
+      ],
+      "activities": [
+        "Analog, digital and mixed-signal electronics",
+        "Design and testing of onboard electronics",
+        "Onboard and payload computers",
+        "Firmware and flight software",
+        "Sensor and subsystem integration",
+        "Development and verification of scientific payloads",
+        "Functional and hardware-in-the-loop testing",
+        "Experimental and training activities for students and young researchers"
+      ],
+      "equipment": [
+        "TODO: main equipment and instruments"
+      ],
+      "relatedProjects": [],
+      "_todo_related": "TODO: projects developed or tested in the lab (e.g. payloads and onboard electronics)",
+      "location": "School of Aerospace Engineering, Via Salaria 851, 00138 Rome",
+      "gallery": [
+        {
+          "image": "assets/images/facilities/nanosatlab-gallery-1.jpg",
+          "alt": "NanoSatLab, view 1",
+          "caption": "TODO: caption for photo 1"
+        },
+        {
+          "image": "assets/images/facilities/nanosatlab-gallery-2.jpg",
+          "alt": "NanoSatLab, view 2",
+          "caption": "TODO: caption for photo 2"
+        },
+        {
+          "image": "assets/images/facilities/nanosatlab-gallery-3.jpg",
+          "alt": "NanoSatLab, view 3",
+          "caption": "TODO: caption for photo 3"
+        },
+        {
+          "image": "assets/images/facilities/nanosatlab-gallery-4.jpg",
+          "alt": "NanoSatLab, view 4",
+          "caption": "TODO: caption for photo 4"
+        }
+      ]
+    },
+    {
+      "id": "ground-station",
+      "name": "SIA Ground Station",
+      "fullName": "Satellite ground station of the School of Aerospace Engineering",
+      "logo": "",
+      "image": "assets/images/facilities/ground-station.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "Satellite tracking, telemetry, telecommand, radio communications and mission operations.",
+      "overview": [
+        "The ground station of the School of Aerospace Engineering supports satellite tracking, radio communications with spacecraft, reception of telemetry and payload data, transmission of telecommands and in-orbit operations. It is also used for ground tests of communication systems, experiments with software-defined radio, research and training.",
+        "The station is being upgraded, including communication systems, antenna control, automation of operations and software integration."
+      ],
+      "activities": [
+        "Satellite tracking",
+        "Reception of telemetry and payload data",
+        "Transmission of telecommands",
+        "Ground tests of satellite communication systems",
+        "Software-defined radio experiments",
+        "Automation of ground station operations",
+        "Support to mission operations",
+        "Research and training"
+      ],
+      "equipment": [
+        "TODO: before publishing bands, antennas and equipment, confirm which systems are operational and which are still being installed or validated"
+      ],
+      "relatedProjects": [],
+      "_todo_related": "TODO: missions operated from the station",
+      "location": "School of Aerospace Engineering, Via Salaria 851, 00138 Rome",
+      "gallery": [
+        {
+          "image": "assets/images/facilities/ground-station-gallery-1.jpg",
+          "alt": "Ground station, antennas",
+          "caption": "TODO: caption for photo 1"
+        },
+        {
+          "image": "assets/images/facilities/ground-station-gallery-2.jpg",
+          "alt": "Ground station, control room",
+          "caption": "TODO: caption for photo 2"
+        },
+        {
+          "image": "assets/images/facilities/ground-station-gallery-3.jpg",
+          "alt": "Ground station, equipment",
+          "caption": "TODO: caption for photo 3"
+        },
+        {
+          "image": "assets/images/facilities/ground-station-gallery-4.jpg",
+          "alt": "Ground station, operations",
+          "caption": "TODO: caption for photo 4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "_readme": "Selected publications shown on pages/publications.html. Add only verified entries (authors, title, venue, year, DOI). The full list stays on IRIS and ORCID.",
+  "fullLists": [
+    { "label": "IRIS Sapienza (institutional repository)", "url": "https://iris.uniroma1.it/" },
+    { "label": "ORCID · Augusto Nascetti", "url": "https://orcid.org/0000-0001-8138-7494" },
+    { "label": "TODO: Google Scholar or Scopus profile", "url": "" }
+  ],
+  "areas": [
+    { "title": "Sensors & Microelectronics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
+    { "title": "Lab-on-Chip & Space Bioanalytics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
+    { "title": "Embedded Systems & Flight Electronics", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] },
+    { "title": "Small Satellites & Mission Operations", "items": [ { "title": "TODO: title", "authors": "TODO: authors", "venue": "TODO: journal, volume, pages, year", "doi": "" } ] }
+  ]
+}

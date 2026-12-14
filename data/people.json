@@ -1,0 +1,60 @@
+{
+  "_readme": "People shown on pages/people.html. Photos: square images in assets/images/people/ (e.g. 600×600). Publish personal data and photos only with each person's consent. Values starting with 'TODO' are shown as markers while showTodos is true.",
+  "leader": {
+    "name": "Prof. Augusto Nascetti",
+    "title": "Group Leader · Electronics (IINF-01/A)",
+    "affiliation": "School of Aerospace Engineering, Sapienza University of Rome",
+    "image": "assets/images/people/augusto-nascetti.jpg",
+    "bio": "His research covers thin-film devices and radiation detectors, low-noise electronics, highly integrated lab-on-chip systems for space and onboard electronics for small satellites. He coordinated the Horizon Europe project ALCYONE and led the development of the AstroBio CubeSat mission.",
+    "email": "augusto.nascetti@uniroma1.it",
+    "links": {
+      "Personal page": "https://sites.google.com/uniroma1.it/augustonascetti/home",
+      "ORCID": "https://orcid.org/0000-0001-8138-7494"
+    }
+  },
+  "groups": [
+    {
+      "title": "Researchers and Collaborators",
+      "members": [
+        {
+          "name": "TODO: name",
+          "role": "TODO: role (e.g. Researcher, Research collaborator)",
+          "interests": "TODO: research interests",
+          "image": "assets/images/people/person-placeholder.jpg",
+          "links": {}
+        },
+        {
+          "name": "TODO: name",
+          "role": "TODO: role",
+          "interests": "TODO: research interests",
+          "image": "assets/images/people/person-placeholder.jpg",
+          "links": {}
+        }
+      ]
+    },
+    {
+      "title": "PhD Students and Research Fellows",
+      "members": [
+        {
+          "name": "TODO: name",
+          "role": "PhD student",
+          "interests": "TODO: thesis topic",
+          "image": "assets/images/people/person-placeholder.jpg",
+          "links": {}
+        },
+        {
+          "name": "TODO: name",
+          "role": "Research fellow",
+          "interests": "TODO: research topic",
+          "image": "assets/images/people/person-placeholder.jpg",
+          "links": {}
+        }
+      ]
+    },
+    {
+      "title": "Alumni",
+      "members": []
+    }
+  ],
+  "_todo_alumni": "TODO: add alumni (name, years, current position) or remove the Alumni group above."
+}

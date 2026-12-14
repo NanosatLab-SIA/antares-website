@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications · ANTARES Research Group</title>
+  <meta name="description" content="Selected publications of the ANTARES group.">
+  <!-- Apply the saved theme before the page is drawn, to avoid a flash of the wrong colours. -->
+  <script>(function(){try{var t=localStorage.getItem('antares-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="icon" href="../assets/logos/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/logos/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/logos/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <nav class="nav" aria-label="Main">
+      <div class="nav-container">
+        <a class="nav-logo" href="../index.html">
+          <!-- TODO: if available, use a version of the logo without the circular text (more legible at this size). -->
+          <img src="../assets/logos/antares-logo.webp" alt="ANTARES logo" class="logo-img" width="44" height="44">
+          <span class="logo-text">ANTARES</span>
+        </a>
+        <div class="nav-right">
+          <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+          <li><a href="heritage.html" class="nav-link">Flight Heritage</a></li>
+          <li><a href="people.html" class="nav-link">People</a></li>
+          <li><a href="publications.html" class="nav-link active" aria-current="page">Publications</a></li>
+          <li><a href="join.html" class="nav-link">Join us</a></li>
+          </ul>
+          <button type="button" class="theme-toggle" aria-label="Change theme">Auto</button>
+          <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Publications</h1>
+        <p class="page-subtitle">Selected papers by research area</p>
+      </div>
+    </section>
+    <section style="padding:20px 0 40px">
+      <div class="container">
+        <div class="detail-layout" style="padding:0">
+          <div id="publications-container"><div class="loading">Loading…</div></div>
+          <aside class="card facts">
+            <div class="fact" style="border:0"><div class="fact-label">Full lists</div>
+              <ul class="earlier-list" id="full-lists" style="margin-top:8px;font-size:15px"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-info">
+          <h3>ANTARES Research Group</h3>
+          <p>Advanced Nanosatellite Technologies and Analytical-Research Embedded Systems</p>
+          <p>School of Aerospace Engineering · Sapienza University of Rome</p>
+          <p data-config="address"></p>
+          <p data-config="email"></p>
+        </div>
+        <div class="footer-links">
+          <a href="join.html" class="footer-link">Contact</a>
+          <a href="people.html" class="footer-link">People</a>
+          <a href="projects.html" class="footer-link">Projects</a>
+          <a href="#" class="footer-link" data-config-href="linkedin">LinkedIn</a>
+          <a href="https://scuolaingegneriaerospaziale.it/" class="footer-link">School of Aerospace Engineering</a>
+          <a href="https://www.uniroma1.it/" class="footer-link">Sapienza</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <!-- TODO: check with the School whether the Sapienza logo or institutional wording is required in the footer. -->
+        <p>&copy; <span id="year">2026</span> ANTARES Research Group, Sapienza University of Rome. Site based on the MIT-licensed Academic Group Website Template.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/data-manager.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/publications.js"></script>
+</body>
+
+</html>

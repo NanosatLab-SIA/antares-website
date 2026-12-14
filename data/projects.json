@@ -1,0 +1,423 @@
+{
+  "_readme": "Projects shown on pages/projects.html and, one by one, on pages/project.html?id=<id>. Any value starting with 'TODO' is shown as a yellow marker while showTodos is true in js/config.js, and hidden when it is false. Statuses are as of December 2026. Images are relative to the site root; replace the placeholder files keeping the same names.",
+  "projects": [
+    {
+      "id": "aphrodite",
+      "title": "APHRODITE",
+      "fullName": "Autonomous PHotosensing Reusable Onboard Device for Immunological Tests Execution",
+      "tagline": "A lab-on-chip device for the analysis of astronauts' salivary biomarkers, tested aboard the International Space Station.",
+      "status": "completed",
+      "statusLabel": "ISS experiment completed, 2026",
+      "featured": true,
+      "funding": "Italian Space Agency (ASI)",
+      "lead": "Principal Investigator: Prof. Mara Mirasoli, University of Bologna",
+      "role": "Co-Investigator and Sapienza unit lead (Prof. Augusto Nascetti)",
+      "partners": [
+        "University of Bologna",
+        "TODO: other partners"
+      ],
+      "crew": "ESA astronaut Sophie Adenot",
+      "period": "TODO: project start and end",
+      "agreement": "TODO: ASI agreement number",
+      "image": "assets/images/projects/aphrodite.jpg",
+      "imageCaption": "TODO: caption and photo credit (e.g. ESA/NASA)",
+      "summary": "Lab-on-chip analysis of salivary biomarkers of astronauts. Five experimental sessions were carried out aboard the ISS in 2026.",
+      "overview": [
+        "APHRODITE is a project funded by the Italian Space Agency to develop a compact and versatile system for the analysis of biological fluids in crewed space missions, and to use it as a technology demonstrator aboard the International Space Station for the quantitative determination of salivary biomarkers related to the health of astronauts. The project is led by the University of Bologna; ANTARES is responsible for the Sapienza unit.",
+        "The device is based on a lab-on-chip with thin-film hydrogenated amorphous silicon sensors that monitor chemiluminescent immunoassays for biomarkers of stress and of impaired immune function. The analytical protocols are developed by the partners in analytical chemistry.",
+        "In perspective, cartridges for other biomarkers could extend the device to further diagnostic tests and biomedical research.",
+        "TODO: list of the specific biomarkers, if it can be published"
+      ],
+      "contribution": [
+        "Design and development of the lab-on-chip device",
+        "Integration of the microfluidic and optoelectronic platform",
+        "Control and acquisition electronics",
+        "Experiment control software",
+        "Graphical interface used by the crew aboard the ISS",
+        "System integration and validation"
+      ],
+      "results": [
+        "In 2026 the experiment was carried out aboard the ISS by ESA astronaut Sophie Adenot, who completed five experimental sessions.",
+        "TODO: summary of the analysis of the flight data, once the results are public"
+      ],
+      "timeline": [
+        {
+          "year": "2026",
+          "text": "Experiment carried out aboard the ISS: five experimental sessions completed."
+        },
+        {
+          "year": "TODO: year",
+          "text": "TODO: flight hardware delivered and integrated"
+        },
+        {
+          "year": "TODO: year",
+          "text": "TODO: project start"
+        }
+      ],
+      "gallery": [
+        {
+          "image": "assets/images/projects/aphrodite-gallery-1.jpg",
+          "alt": "APHRODITE lab-on-chip cartridge"
+        },
+        {
+          "image": "assets/images/projects/aphrodite-gallery-2.jpg",
+          "alt": "Integration of the APHRODITE device in the laboratory"
+        },
+        {
+          "image": "assets/images/projects/aphrodite-gallery-3.jpg",
+          "alt": "APHRODITE experiment aboard the ISS"
+        }
+      ],
+      "publications": [
+        "TODO: publications related to APHRODITE (authors, title, venue, year, DOI)"
+      ],
+      "acknowledgement": "TODO: funding acknowledgement in the wording required by ASI",
+      "links": {
+        "website": "TODO: project website",
+        "news": "TODO: ASI or ESA news link"
+      },
+      "related": [
+        "astrobio-cubesat",
+        "pleiades"
+      ],
+      "logo": "assets/images/logos/aphrodite.webp"
+    },
+    {
+      "id": "alcyone",
+      "title": "ALCYONE",
+      "fullName": "Autonomous Living Cell analYsis ON-chip for Evaluation of space Environment Effects",
+      "tagline": "An autonomous, miniaturized lab-on-chip platform to study how the space radiation environment affects living cells.",
+      "status": "completed",
+      "statusLabel": "Completed: integrated breadboard validated, 2026",
+      "featured": true,
+      "funding": "European Union, Horizon Europe",
+      "lead": "Coordinator: Sapienza University of Rome (Prof. Augusto Nascetti)",
+      "role": "Project coordinator (Sapienza, Prof. Augusto Nascetti)",
+      "partners": [
+        "University of Twente",
+        "Karolinska Institutet",
+        "Karlsruhe Institute of Technology",
+        "TODO: complete partner list"
+      ],
+      "period": "TODO: project start and end",
+      "agreement": "TODO: grant agreement number (required in EU acknowledgements)",
+      "image": "assets/images/projects/alcyone.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "Autonomous lab-on-chip platform with four micro-incubators to study the effects of space radiation on living cells. Integrated breadboard validated in 2026.",
+      "overview": [
+        "ALCYONE develops an autonomous, miniaturized lab-on-chip platform to study the effects of the space radiation environment on biological systems. The project combines electronics, microfluidics, biology, dosimetry, automation and space systems engineering.",
+        "The chip, about 5 × 5 cm, holds four independent micro-incubators for cell cultures. Optical detection relies on integrated thin-film photosensors, and the platform includes integrated dosimetry, control and acquisition electronics, and supervision software with a graphical interface."
+      ],
+      "contribution": [
+        "Coordination of the project",
+        "TODO: confirm the specific contribution of the Sapienza unit (e.g. platform design, integrated photosensors, electronics, supervision software, breadboard integration)"
+      ],
+      "results": [
+        "The project developed and validated an integrated breadboard of the system and closed with a positive final review in 2026.",
+        "ALCYONE is a technology platform: it has not flown."
+      ],
+      "timeline": [
+        {
+          "year": "2026",
+          "text": "Positive final review; integrated breadboard validated."
+        },
+        {
+          "year": "TODO: year",
+          "text": "TODO: project start"
+        }
+      ],
+      "publications": [
+        "TODO: publications related to ALCYONE"
+      ],
+      "acknowledgement": "TODO: EU funding acknowledgement with grant agreement number and EU emblem",
+      "links": {
+        "website": "https://www.uniroma1.it/it/pagina/alcyone",
+        "cordis": "TODO: CORDIS page"
+      },
+      "related": [
+        "borealis",
+        "pleiades"
+      ],
+      "logo": "assets/images/logos/alcyone.webp",
+      "fundingLogo": "assets/images/logos/eu-funded.png"
+    },
+    {
+      "id": "borealis",
+      "title": "BOREALIS",
+      "fullName": "Biofilm Onboard Radiation Exposure Assessment Lab In Space",
+      "tagline": "An autonomous laboratory on a 6U CubeSat to study the growth of biofilms in space.",
+      "status": "ongoing",
+      "statusLabel": "In development",
+      "featured": true,
+      "funding": "Italian Space Agency (ASI), ALCOR programme",
+      "lead": "TODO: Principal Investigator and lead institution",
+      "role": "Technical lead and Sapienza unit lead (Prof. Augusto Nascetti)",
+      "partners": [
+        "University of Bologna",
+        "School of Aerospace Engineering, Sapienza University of Rome",
+        "Kayser Italia Srl"
+      ],
+      "period": "TODO: project start and end",
+      "agreement": "TODO: ASI agreement number",
+      "image": "assets/images/projects/borealis.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "Autonomous biofilm laboratory on a 6U CubeSat, with fluorescence monitoring and radiation dosimetry. Integrated breadboard under verification.",
+      "overview": [
+        "BOREALIS is a 6U CubeSat mission funded by the Italian Space Agency within the ALCOR programme and carried out by the University of Bologna, the School of Aerospace Engineering of Sapienza University of Rome and Kayser Italia Srl. It will study the combined effects of microgravity and ionizing radiation on the growth and evolution of genetically modified microbial biofilms, using a lab-on-chip developed to monitor the experiments in real time.",
+        "The mission will also test radioprotection strategies, including physical shielding and a pharmacological treatment.",
+        "The payload combines lab-on-chip devices for microbial culture, optical monitoring of biofilm growth with fluorescence detection, acquisition and control electronics, automated experiments, thermal control and radiation dosimetry with the LabDos system, integrated with the satellite bus.",
+        "The project builds on the experience of PLEIADES, AstroBio CubeSat and other activities of the group."
+      ],
+      "contribution": [
+        "Technical lead of the project",
+        "TODO: confirm the specific contribution of the Sapienza unit (e.g. lab-on-chip payload, optical monitoring, electronics, automation, LabDos, payload–bus integration)"
+      ],
+      "results": [
+        "As of December 2026, the integrated breadboard of payload and satellite bus is being verified, including hardware-in-the-loop tests.",
+        "BOREALIS has not been launched yet."
+      ],
+      "timeline": [
+        {
+          "year": "2026",
+          "text": "Verification of the integrated payload–bus breadboard, including hardware-in-the-loop tests."
+        },
+        {
+          "year": "TODO: year",
+          "text": "TODO: project start"
+        }
+      ],
+      "publications": [
+        "TODO: publications related to BOREALIS"
+      ],
+      "acknowledgement": "TODO: funding acknowledgement in the wording required by ASI",
+      "links": {},
+      "related": [
+        "astrobio-cubesat",
+        "alcyone"
+      ],
+      "logo": "assets/images/logos/borealis.webp"
+    },
+    {
+      "id": "astrobio-cubesat",
+      "title": "AstroBio CubeSat",
+      "fullName": "",
+      "tagline": "A 3U CubeSat that validated highly integrated lab-on-chip technologies in orbit.",
+      "status": "completed",
+      "statusLabel": "Launched 13 July 2022, Vega-C maiden flight",
+      "featured": false,
+      "funding": "ASI, INAF and Sapienza collaboration",
+      "lead": "TODO: Principal Investigator",
+      "role": "Co-Investigator; design, development, integration and in-orbit operations of the satellite; lab-on-chip payload and electronics",
+      "partners": [
+        "Italian Space Agency (ASI)",
+        "National Institute for Astrophysics, Arcetri Astrophysical Observatory (INAF-OAA)",
+        "School of Aerospace Engineering, Sapienza University of Rome"
+      ],
+      "period": "TODO: project period",
+      "agreement": "ASI–INAF agreement 2019-30-HH.0",
+      "image": "assets/images/projects/astrobio-cubesat.jpg",
+      "imageCaption": "TODO: caption and photo credit",
+      "summary": "3U CubeSat launched on 13 July 2022 on the Vega-C maiden flight to validate lab-on-chip technologies in orbit.",
+      "overview": [
+        "AstroBio CubeSat (ABCS) is a 3U CubeSat hosting a small automated laboratory for research in astrobiology, life sciences, biotechnology and pharmaceutical technologies. The project was supported by the Italian Space Agency in collaboration with INAF – Arcetri Astrophysical Observatory and the School of Aerospace Engineering of Sapienza.",
+        "Its goal was to test in medium Earth orbit, inside the Van Allen belts, an automated laboratory based on origami lab-on-chip technology: a highly integrated, multiparametric in-situ platform running immunoenzymatic tests with chemiluminescence detection by thin-film hydrogenated amorphous silicon sensors. The payload was housed in a sealed container with thermal control and read by multichannel electronics (MARIE)."
+      ],
+      "contribution": [
+        "Design, development, integration and in-orbit operations of the satellite",
+        "Lab-on-chip technologies and integrated thin-film photosensors",
+        "Multichannel readout electronics",
+        "Sealed payload with thermal control and automated experiments"
+      ],
+      "results": [
+        "Launched on 13 July 2022 on the maiden flight of the Vega-C launcher.",
+        "TODO: summary of in-orbit results, with references"
+      ],
+      "timeline": [
+        {
+          "year": "2022",
+          "text": "Launch on the Vega-C maiden flight (13 July)."
+        }
+      ],
+      "publications": [
+        "TODO: publications related to AstroBio CubeSat"
+      ],
+      "acknowledgement": "",
+      "links": {},
+      "related": [
+        "pleiades",
+        "borealis"
+      ],
+      "logo": "assets/images/logos/astrobio-cubesat.webp"
+    },
+    {
+      "id": "pleiades",
+      "title": "PLEIADES",
+      "fullName": "Planetary Life Explorer with Integrated Analytical Detection and Embedded Sensors",
+      "tagline": "Highly integrated lab-on-chip technologies for the search for biomarkers and traces of life in planetary exploration.",
+      "status": "TODO",
+      "statusLabel": "TODO: status (ongoing or completed)",
+      "featured": false,
+      "funding": "Italian Space Agency (ASI)",
+      "lead": "Principal Investigator: Prof. Augusto Nascetti",
+      "role": "Principal Investigator",
+      "partners": [
+        "TODO: partners"
+      ],
+      "period": "TODO: project period",
+      "agreement": "ASI agreement 2015-037-R.0",
+      "image": "assets/images/projects/pleiades.jpg",
+      "imageCaption": "TODO: caption",
+      "summary": "Lab-on-chip technologies with integrated thin-film photosensors for biomarker detection in planetary exploration; the basis of AstroBio CubeSat.",
+      "overview": [
+        "PLEIADES developed highly integrated lab-on-chip technologies for space applications, with a focus on the search for biomarkers and traces of life in planetary exploration.",
+        "The project produced microfluidic devices with integrated thin-film photosensors and optical acquisition systems for bioanalytical applications. These technologies are the basis of AstroBio CubeSat and later projects. The group's PLEIADES Lab takes its name from this project."
+      ],
+      "contribution": [
+        "Project leadership",
+        "Microfluidic devices with integrated thin-film photosensors",
+        "Optical acquisition systems"
+      ],
+      "results": [
+        "TODO: main results, with references"
+      ],
+      "timeline": [],
+      "publications": [
+        "TODO: publications related to PLEIADES"
+      ],
+      "acknowledgement": "",
+      "links": {},
+      "related": [
+        "astrobio-cubesat",
+        "besides"
+      ],
+      "logo": "assets/images/logos/pleiades-lab.webp",
+      "_todo_logo": "TODO: PLEIADES uses the PLEIADES Lab logo; replace if the project has its own logo."
+    },
+    {
+      "id": "besides",
+      "title": "BESIDES",
+      "fullName": "BiomolEcular SIgnature DEtection System",
+      "tagline": "A lab-on-chip analytical platform for the detection of molecular signatures of life in astrobiology missions.",
+      "status": "TODO",
+      "statusLabel": "TODO: status (ongoing or completed)",
+      "featured": false,
+      "funding": "Italian Space Agency (ASI)",
+      "lead": "TODO: Principal Investigator",
+      "role": "Co-Investigator and Sapienza unit lead (Prof. Augusto Nascetti)",
+      "partners": [
+        "TODO: partners"
+      ],
+      "period": "TODO: project period",
+      "agreement": "TODO: ASI agreement number",
+      "image": "assets/images/projects/besides.jpg",
+      "imageCaption": "TODO: caption",
+      "summary": "Immunoassays, enzyme assays and molecularly imprinted polymers with chemiluminescence and bioluminescence detection on a-Si:H photosensor arrays.",
+      "overview": [
+        "BESIDES develops a lab-on-chip analytical platform for the search for biomarkers of life in astrobiology and planetary exploration missions.",
+        "The system integrates microfluidic networks for samples and reagents, detection sites for different bioanalytical methods (immunoassays, enzyme assays, molecularly imprinted polymers), chemiluminescence and bioluminescence detection, arrays of integrated hydrogenated amorphous silicon thin-film photosensors, and readout and control electronics."
+      ],
+      "contribution": [
+        "TODO: specific contribution of the Sapienza unit"
+      ],
+      "results": [
+        "TODO: main results"
+      ],
+      "timeline": [],
+      "publications": [
+        "TODO: publications related to BESIDES"
+      ],
+      "acknowledgement": "",
+      "links": {},
+      "related": [
+        "pleiades"
+      ],
+      "logo": "assets/images/logos/besides.webp"
+    },
+    {
+      "id": "wear-me",
+      "title": "WEAR-ME!",
+      "fullName": "Wound Healing Real Time Monitoring Multisensing Electronics",
+      "tagline": "Wearable, miniaturized multisensing technologies to monitor wound healing and the health of astronauts.",
+      "status": "TODO",
+      "statusLabel": "TODO: status (ongoing or completed)",
+      "featured": false,
+      "funding": "Italian Space Agency (ASI)",
+      "lead": "TODO: Principal Investigator",
+      "role": "Sapienza unit lead (Prof. Augusto Nascetti)",
+      "partners": [
+        "TODO: partners"
+      ],
+      "period": "TODO: project period",
+      "agreement": "TODO: ASI agreement number",
+      "image": "assets/images/projects/wear-me.jpg",
+      "imageCaption": "TODO: caption",
+      "summary": "Wearable multisensing electronics for non-invasive monitoring of wound healing and physiological parameters.",
+      "overview": [
+        "WEAR-ME! develops wearable, miniaturized and multisensing technologies to monitor wound healing and parameters useful to assess the health of astronauts.",
+        "The project includes integrated sensing systems for the non-invasive monitoring of biomarkers and physiological parameters."
+      ],
+      "contribution": [
+        "TODO: specific contribution of the Sapienza unit"
+      ],
+      "results": [
+        "TODO: main results"
+      ],
+      "timeline": [],
+      "publications": [
+        "TODO: publications related to WEAR-ME!"
+      ],
+      "acknowledgement": "",
+      "links": {},
+      "related": [
+        "aphrodite"
+      ]
+    }
+  ],
+  "earlier": [
+    {
+      "title": "ARTEMIDE",
+      "details": "MIUR PRIN 2010–2011 · Principal Investigator",
+      "description": "Integrated lab-on-chip for the early diagnosis of viral infections."
+    },
+    {
+      "title": "OTASENS",
+      "details": "EU FP7, grant 232245 · Participant",
+      "description": "TODO: short description"
+    },
+    {
+      "title": "DEMOTOX",
+      "details": "EU FP7",
+      "description": "TODO: short description and role"
+    },
+    {
+      "title": "ADD-HEALTH",
+      "details": "TODO: funding and role",
+      "description": "TODO: short description"
+    },
+    {
+      "title": "HASPIDE",
+      "details": "TODO: funding and role",
+      "description": "TODO: short description"
+    },
+    {
+      "title": "Smart TLC plate",
+      "details": "FILAS BusinessLab · Participant",
+      "description": "TODO: short description"
+    },
+    {
+      "title": "Lab-on-chip for prebiotic molecules",
+      "details": "Sapienza, 2008 · Principal Investigator",
+      "description": "Search for prebiotic molecules in planetary exploration."
+    },
+    {
+      "title": "UV photosensor array for DNA recognition",
+      "details": "PRIN 2005 · Participant",
+      "description": "Optical detection of DNA."
+    },
+    {
+      "title": "Hybrid Detector Technologies",
+      "details": "Principal Investigator",
+      "description": "Hybrid radiation detector technologies."
+    }
+  ]
+}

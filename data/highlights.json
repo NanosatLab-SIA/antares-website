@@ -1,0 +1,9 @@
+{
+  "_readme": "A few milestones for the home page. Day-to-day news go on LinkedIn, not here.",
+  "highlights": [
+    { "year": "2026", "title": "APHRODITE", "text": "Lab-on-chip experiment completed aboard the ISS: five sessions carried out by ESA astronaut Sophie Adenot.", "projectId": "aphrodite" },
+    { "year": "2026", "title": "ALCYONE", "text": "Positive final review of the Horizon Europe project coordinated by Sapienza; integrated breadboard validated.", "projectId": "alcyone" },
+    { "year": "2026", "title": "BOREALIS", "text": "Integrated breadboard of payload and satellite bus under verification, including hardware-in-the-loop tests.", "projectId": "borealis" },
+    { "year": "2022", "title": "AstroBio CubeSat", "text": "Launched on 13 July 2022 on the Vega-C maiden flight to validate lab-on-chip technologies in orbit.", "projectId": "astrobio-cubesat" }
+  ]
+}

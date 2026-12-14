@@ -1,0 +1,53 @@
+{
+  "_readme": "Missions and experiments in space (pages/heritage.html and the home page). For each one, state what the group actually did.",
+  "missions": [
+    {
+      "year": "2012",
+      "name": "UniCubeSat-GG",
+      "type": "CubeSat",
+      "contribution": "Onboard computer, based on the ABACUS architecture developed for this mission."
+    },
+    {
+      "year": "2014",
+      "name": "TIGRISAT",
+      "type": "3U CubeSat · launched 19 June 2014 from Yasny",
+      "contribution": "Built by Italian and Iraqi students of Sapienza within the first Advanced Training Course in Aerospace Engineering supported by the Italian Ministry of Foreign Affairs and Iraqi ministries. Designed by the students with the support of professors of the School, and built and tested in the Nano-Satellite Electronics Lab. Our contribution: onboard electronics, communication systems and in-orbit operations. TIGRISAT has passed ten years of operation in orbit.",
+      "logo": "assets/images/logos/tigrisat.webp"
+    },
+    {
+      "year": "2021",
+      "name": "STECCO",
+      "type": "PocketQube",
+      "contribution": "Developed by the group with colleagues of the School, from the PHOEBE onboard computer and the structure to integration, testing and in-orbit operations.",
+      "note": "TODO: full names of the colleagues to acknowledge (Carletta, Schirone)"
+    },
+    {
+      "year": "2022",
+      "name": "AstroBio CubeSat",
+      "type": "3U CubeSat · Vega-C maiden flight",
+      "contribution": "Design, development, integration and operation of the satellite; lab-on-chip payload and readout electronics.",
+      "projectId": "astrobio-cubesat",
+      "logo": "assets/images/logos/astrobio-cubesat.webp"
+    },
+    {
+      "year": "2026",
+      "name": "APHRODITE",
+      "type": "Experiment aboard the ISS",
+      "contribution": "Lab-on-chip device, electronics, experiment software and onboard interface. Five experimental sessions carried out by ESA astronaut Sophie Adenot.",
+      "projectId": "aphrodite",
+      "logo": "assets/images/logos/aphrodite.webp"
+    }
+  ],
+  "next": [
+    {
+      "name": "BOREALIS",
+      "text": "6U CubeSat with an autonomous biofilm laboratory. In development: integrated breadboard under verification.",
+      "projectId": "borealis"
+    },
+    {
+      "name": "ALCYONE",
+      "text": "Lab-on-chip platform for cell studies in the space radiation environment. Integrated breadboard validated on the ground; not flown.",
+      "projectId": "alcyone"
+    }
+  ]
+}
