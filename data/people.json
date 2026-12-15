@@ -28,9 +28,11 @@
           "name": "Lorenzo Thomas Contessa",
           "role": "PhD Student",
           "email": "b64:bG9yZW56b3Rob21hcy5jb250ZXNzYUB1bmlyb21hMS5pdA==",
-          "interests": "",
+          "interests": "Space Systems, Space Missions, OBC, On-Board Software, Ground Segment",
           "image": "assets/images/people/lorenzo-thomas-contessa.jpg",
-          "links": {}
+          "links": {
+            "ORCID": "https://orcid.org/0009-0006-2225-349X"
+          }
         },
         {
           "name": "Michela Cutigni",
@@ -76,9 +78,11 @@
           "name": "Elisa Rosella",
           "role": "PhD Student",
           "email": "b64:ZWxpc2Eucm9zZWxsYUB1bmlyb21hMS5pdA==",
-          "interests": "",
+          "interests": "Space Systems, Space Missions, Satellites, Payload, Lab-on-Chip",
           "image": "assets/images/people/elisa-rosella.jpg",
-          "links": {}
+          "links": {
+            "ORCID": "https://orcid.org/0009-0001-3769-833X"
+          }
         }
       ]
     },

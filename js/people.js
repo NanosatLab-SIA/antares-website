@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', async function () {
   const { esc, text, visible } = window.ui;
   const dm = window.dataManager;
   const linkButtons = (links, cls) => Object.entries(links || {}).filter(([, v]) => visible(v))
-    .map(([k, v]) => `<a class="${cls}" href="${esc(v)}">${esc(k)}</a>`).join('');
+    .map(([k, v]) => `<a class="${cls}" href="${esc(v)}" target="_blank" rel="noopener">${esc(k)}</a>`).join('');
   try {
     const data = await dm.loadData('people');
     const L = data.leader;
