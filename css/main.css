@@ -22,6 +22,7 @@
   --pill-text: #0b3a5e;
   --space: #1a73a8;           /* "space" blue: missions, years, status */
   --space-soft: #e8f3f9;
+  --photo-ring: rgba(11, 58, 94, 0.28);  /* thin ring around profile photos */
   --logo-red: #c00014;        /* red of the orbit in the logo: thin accents only */
   --foot-bg: #032d49;
   --foot-text: #e4edf5;
@@ -36,7 +37,7 @@
 [data-theme="dark"] {
   --bg: #10151c; --text: #e6ecf2; --head: #f2f6fa; --sub: #c9d2dc; --muted: #a0abb8;
   --line: #26303b; --card: #171d25; --soft: #1a222c; --accent: #8db8e0;
-  --pill-bg: #12304a; --pill-text: #dceaf6; --space: #6cc3e8; --space-soft: #10283a;
+  --pill-bg: #12304a; --pill-text: #dceaf6; --space: #6cc3e8; --space-soft: #10283a; --photo-ring: rgba(255, 255, 255, 0.3);
   --foot-bg: #0a2236; --foot-text: #dceaf6;
   --shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
@@ -45,7 +46,7 @@
   :root:not([data-theme="light"]) {
     --bg: #10151c; --text: #e6ecf2; --head: #f2f6fa; --sub: #c9d2dc; --muted: #a0abb8;
     --line: #26303b; --card: #171d25; --soft: #1a222c; --accent: #8db8e0;
-    --pill-bg: #12304a; --pill-text: #dceaf6; --space: #6cc3e8; --space-soft: #10283a;
+    --pill-bg: #12304a; --pill-text: #dceaf6; --space: #6cc3e8; --space-soft: #10283a; --photo-ring: rgba(255, 255, 255, 0.3);
     --foot-bg: #0a2236; --foot-text: #dceaf6;
     --shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     color-scheme: dark;
@@ -223,14 +224,14 @@ img.mission-logo { background: #ffffff; border-radius: 6px; padding: 4px; }
 
 /* ---------- People (template structure) ---------- */
 .leader-card { display: flex; flex-wrap: wrap; gap: 20px 28px; align-items: center; padding: 24px; margin-bottom: 50px; }
-.leader-card img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; }
+.leader-card img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--photo-ring); }
 .leader-name { font-size: 24px; font-weight: 700; }
 .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 30px; margin-bottom: 50px; }
 .person-card { padding: 20px; transition: box-shadow 0.3s ease; display: flex; flex-direction: column; }
 .person-card .person-links { margin-top: auto; }
 .person-role { display: block; }
 .person-card:hover { box-shadow: var(--shadow); }
-.person-photo img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin: 0 auto 15px; }
+.person-photo img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin: 0 auto 15px; box-shadow: 0 0 0 1px var(--photo-ring); }
 .person-name { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--head); }
 .person-title { font-size: 14px; color: var(--accent); font-weight: 600; margin-bottom: 10px; }
 .person-interests { font-size: 14px; color: var(--sub); margin-bottom: 12px; }
