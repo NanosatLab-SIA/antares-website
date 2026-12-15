@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', async function () {
         <div class="card person-card">
           <div class="person-photo"><img src="${esc(dm.asset(m.image))}" alt="${esc(m.name)}"></div>
           <div class="person-name">${text(m.name)}</div>
-          <div class="person-title">${text(m.role)}</div>
+          <div class="person-title">${String(m.role || '').split('·').map((r) => r.trim()).filter(visible).map((r) => `<span class="person-role">${esc(r)}</span>`).join('')}</div>
           ${visible(m.interests) ? `<div class="person-interests">${text(m.interests)}</div>` : ''}
           <div class="person-links">${linkButtons(m.links, 'person-link')}${visible(m.email) ? `<a class="person-link" href="mailto:${esc(window.ui.email(m.email))}">E-mail</a>` : ''}</div>
         </div>`).join('')}</div>`).join('');

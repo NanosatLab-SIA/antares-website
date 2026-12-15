@@ -226,7 +226,9 @@ img.mission-logo { background: #ffffff; border-radius: 6px; padding: 4px; }
 .leader-card img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; }
 .leader-name { font-size: 24px; font-weight: 700; }
 .people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 30px; margin-bottom: 50px; }
-.person-card { padding: 20px; transition: box-shadow 0.3s ease; }
+.person-card { padding: 20px; transition: box-shadow 0.3s ease; display: flex; flex-direction: column; }
+.person-card .person-links { margin-top: auto; }
+.person-role { display: block; }
 .person-card:hover { box-shadow: var(--shadow); }
 .person-photo img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin: 0 auto 15px; }
 .person-name { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--head); }
