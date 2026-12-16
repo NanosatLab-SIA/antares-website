@@ -54,9 +54,11 @@
           "name": "Vahid Omrani",
           "role": "PhD Student",
           "email": "b64:dmFoaWQub21yYW5pQHVuaXJvbWExLml0",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Biosensors, Microfluidics, Multiphase Flow, Lab-on-Chip, Drug Delivery, Droplet Generation",
+          "image": "assets/images/people/vahid-omrani.jpg",
+          "links": {
+            "Scholar": "https://scholar.google.com/citations?user=BrqFglkAAAAJ"
+          }
         },
         {
           "name": "Emanuele Pagano",
@@ -109,9 +111,11 @@
           "name": "Zahra Mazidi",
           "role": "Special Master Student · Research Grant",
           "email": "b64:ei5tYXppZGk5NEBnbWFpbC5jb20=",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Biosensors, Targeted Drug Delivery, Microfluidics (Lab-on-Chip), Biopolymers, Nanobiomaterials, Core-Shell Droplets",
+          "image": "assets/images/people/zahra-mazidi.jpg",
+          "links": {
+            "Scholar": "https://scholar.google.com/citations?user=90l_vrYAAAAJ"
+          }
         },
         {
           "name": "Sahiti Sriramoju",
