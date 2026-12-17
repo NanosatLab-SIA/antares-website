@@ -20,9 +20,11 @@
           "name": "Parsa Abbasrezaee",
           "role": "PhD Student",
           "email": "b64:cGFyc2EuYWJiYXNyZXphZWVAdW5pcm9tYTEuaXQ=",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "System Engineering, Risk Assessment, Space Systems Collision Avoidance, Lab-on-Chip Technology, Microfluidic Systems, Biosensors",
+          "image": "assets/images/people/parsa-abbasrezaee.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0000-0002-4885-9792"
+          }
         },
         {
           "name": "Lorenzo Thomas Contessa",
