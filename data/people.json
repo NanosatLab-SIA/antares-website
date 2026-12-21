@@ -48,9 +48,11 @@
           "name": "Lorenzo Nardi",
           "role": "PhD Student",
           "email": "b64:bG9yZW56by5uYXJkaUB1bmlyb21hMS5pdA==",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Space Systems, Space Missions, OBC, On-Board Software, Ground Segment",
+          "image": "assets/images/people/lorenzo-nardi.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0009-0000-2538-7764"
+          }
         },
         {
           "name": "Vahid Omrani",
@@ -66,9 +68,11 @@
           "name": "Emanuele Pagano",
           "role": "PhD Student",
           "email": "b64:ZW1hbnVlbGUucGFnYW5vQHVuaXJvbWExLml0",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Lab-on-Chip, Space Systems, Electronics, CubeSats, Microfluidics",
+          "image": "assets/images/people/emanuele-pagano.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0009-0006-8823-4419"
+          }
         },
         {
           "name": "Giulia Petrucci",
@@ -98,16 +102,19 @@
           "role": "Research Grant",
           "email": "b64:ZW1hbmkuMjAyMTAwOUBzdHVkZW50aS51bmlyb21hMS5pdA==",
           "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
+          "image": "assets/images/people/venkata-sai-siva-sankaram-emani.jpg",
           "links": {}
         },
         {
           "name": "Francesco Maura",
           "role": "Master Student · Research Grant",
           "email": "b64:ZnJhbmNlc2NvLm1hdXJhQHVuaXJvbWExLml0",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Space Systems, Cybersecurity, Physical Security, OBC, Space Mission Analysis, Programming",
+          "image": "assets/images/people/francesco-maura.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0009-0006-2942-8184",
+            "SIA Profile": "https://scuolaingegneriaerospaziale.it/team/f-maura"
+          }
         },
         {
           "name": "Zahra Mazidi",
@@ -124,7 +131,7 @@
           "role": "Research Grant",
           "email": "b64:c3JpcmFtb2p1LjIwMjEwMzRAc3R1ZGVudGkudW5pcm9tYTEuaXQ=",
           "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
+          "image": "assets/images/people/sahiti-sriramoju.jpg",
           "links": {}
         }
       ]
