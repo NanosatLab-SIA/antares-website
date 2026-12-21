@@ -20,7 +20,8 @@ document.addEventListener('DOMContentLoaded', async function () {
     const section = (title, html) => html ? `<section class="detail-section prose"><h2>${title}</h2>${html}</section>` : '';
     const tl = (p.timeline || []).filter((t) => visible(t.text));
     const timeline = tl.length ? `<div style="border-top:1px solid var(--line)">${tl.map((t) => `<div class="timeline-row"><div class="timeline-year">${text(t.year)}</div><div>${text(t.text)}</div></div>`).join('')}</div>` : '';
-    const gallery = (p.gallery || []).length ? `<div class="gallery-grid">${p.gallery.map((g) => `<img src="${esc(dm.asset(g.image))}" alt="${esc(g.alt)}" loading="lazy">`).join('')}</div>` : '';
+    // Gallery items: { "image": ... } for a photo, or { "video": ..., "poster": ... } for an MP4.
+    const gallery = (p.gallery || []).length ? `<div class="gallery-grid">${p.gallery.map((g) => window.ui.media(g)).join('')}</div>` : '';
     const related = (p.related || []).map((rid) => data.projects.find((x) => x.id === rid)).filter(Boolean)
       .map((r) => `<a class="card related-card" href="project.html?id=${esc(r.id)}"><div class="card-title">${esc(r.title)}</div><div class="card-text">${text(r.tagline)}</div></a>`).join('');
 
@@ -34,7 +35,7 @@ document.addEventListener('DOMContentLoaded', async function () {
         </header>
         <div class="detail-layout">
           <div>
-            <img class="detail-cover" src="${esc(dm.asset(p.image))}" alt="${esc(p.title)}">
+            ${window.ui.media({ image: p.image, video: p.video, poster: p.videoPoster, autoplay: p.videoAutoplay, alt: p.title }, 'detail-cover')}
             ${visible(p.imageCaption) ? `<div class="detail-caption">${text(p.imageCaption)}</div>` : ''}
             ${section('Overview', paragraphs(p.overview))}
             ${section('Our contribution', list(p.contribution))}

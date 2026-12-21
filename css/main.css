@@ -209,7 +209,9 @@ img.mission-logo { background: #ffffff; border-radius: 6px; padding: 4px; }
 .timeline-row { display: flex; gap: 18px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .timeline-year { flex: 0 0 110px; font-weight: 600; color: var(--space); font-size: 15px; }
 .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.gallery-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.gallery-grid img, .gallery-grid video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+/* Videos are letterboxed, not cropped, so the player controls and the whole frame stay visible. */
+video.detail-cover, .gallery-grid video { object-fit: contain; background: #000; }
 .gallery-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .gallery-item { margin: 0; }
 .gallery-item figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }

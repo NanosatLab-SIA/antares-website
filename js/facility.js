@@ -18,8 +18,9 @@ document.addEventListener('DOMContentLoaded', async function () {
     const related = (f.relatedProjects || []).map((pid) => projects.find((p) => p.id === pid)).filter(Boolean)
       .map((p) => `<a class="card related-card" href="project.html?id=${esc(p.id)}"><div class="card-title">${esc(p.title)}</div><div class="card-text">${text(p.tagline)}</div></a>`).join('');
     const section = (title, html) => html ? `<section class="detail-section prose"><h2>${title}</h2>${html}</section>` : '';
+    // Gallery items: { "image": ... } for a photo (linked to the full-size file), or { "video": ..., "poster": ... } for an MP4.
     const gallery = (f.gallery || []).length ? `<div class="gallery-grid gallery-grid-2">${f.gallery.map((g) => `
-      <figure class="gallery-item"><a href="${esc(dm.asset(g.image))}"><img src="${esc(dm.asset(g.image))}" alt="${esc(g.alt)}" loading="lazy"></a>
+      <figure class="gallery-item">${visible(g.video) ? window.ui.media(g) : `<a href="${esc(dm.asset(g.image))}">${window.ui.media(g)}</a>`}
       ${visible(g.caption) ? `<figcaption>${text(g.caption)}</figcaption>` : ''}</figure>`).join('')}</div>` : '';
     const email = window.ui.email((window.SITE_CONFIG || {}).email);
 
@@ -33,7 +34,7 @@ document.addEventListener('DOMContentLoaded', async function () {
         </header>
         <div class="detail-layout">
           <div>
-            ${f.image ? `<img class="detail-cover" src="${esc(dm.asset(f.image))}" alt="${esc(f.name)}">
+            ${visible(f.image) || visible(f.video) ? `${window.ui.media({ image: f.image, video: f.video, poster: f.videoPoster, autoplay: f.videoAutoplay, alt: f.name }, 'detail-cover')}
             ${visible(f.imageCaption) ? `<div class="detail-caption">${text(f.imageCaption)}</div>` : ''}` : ''}
             ${section('About the lab', paragraphs(f.overview))}
             ${section('Activities', list(f.activities))}

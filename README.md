@@ -32,6 +32,7 @@ python3 -m http.server 8000
 | Highlighted milestones on the Home page | `data/highlights.json` (news goes on LinkedIn) |
 | Text of Home, Research, Facilities, Join us | directly in the `.html` files |
 | Colours and fonts | `css/main.css` (variables at the top of the file) |
+| Videos (MP4) of projects and laboratories | `assets/videos/projects/`, `assets/videos/facilities/` (see "Videos" below) |
 
 To add a project, just add an entry to `data/projects.json`: it appears in the list automatically and gets its own page at `project.html?id=<id>`.
 
@@ -66,6 +67,25 @@ To update the publications page, replace `data/publications.json` with a new fil
 - `doi`: just the identifier, without `https://doi.org/`. Use `""` if there is none.
 - `url` (optional): link shown as "Scopus" when there is no DOI.
 - `fullLists`: the links in the "Full lists" box on the right.
+
+## Videos
+
+Project and laboratory pages can show an MP4 video instead of a photo, both at the top of the page and in the gallery.
+
+1. Put the file in `assets/videos/projects/` (projects) or `assets/videos/facilities/` (laboratories). Name it like the matching image: `<id>.mp4` for the main video, `<id>-gallery-<n>.mp4` for the gallery.
+2. In `data/projects.json` or `data/facilities.json`:
+   - **Main video**: add `"video": "assets/videos/projects/<id>.mp4"` to the project. It replaces `image` at the top of the page; keep `image` anyway, as it is used if `video` is removed. `"videoPoster"` (optional) is a still image shown before the video starts; if it is empty, the browser shows the first frame.
+   - **Gallery**: use an item like `{ "video": "assets/videos/projects/<id>-gallery-1.mp4", "poster": "", "autoplay": false, "alt": "Short description" }` in place of `{ "image": ..., "alt": ... }`. Photos and videos can be mixed.
+
+The video is shown with play controls. By default it does not start by itself. To make it start on its own, add `"videoAutoplay": true` (main video) or `"autoplay": true` (gallery item). An autoplaying video is **muted and loops**, because browsers block autoplay with sound; visitors can still pause it or turn the sound on with the controls. Visitors whose system asks for reduced motion get the normal player, without autoplay.
+
+Use MP4 with H.264 video and AAC audio (plays in every browser), at most 1920 px wide, and keep files small: a few tens of MB at most. GitHub refuses files over 100 MB. To compress a video with [ffmpeg](https://ffmpeg.org/):
+
+```
+ffmpeg -i original.mp4 -c:v libx264 -crf 26 -preset slow -vf "scale='min(1920,iw)':-2" -c:a aac -b:a 128k -movflags +faststart aphrodite.mp4
+```
+
+(`-movflags +faststart` lets the video start playing before it has fully downloaded. Add `-an` instead of the audio options to remove the sound.)
 
 ## E-mail addresses
 

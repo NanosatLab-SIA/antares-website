@@ -63,6 +63,28 @@ window.ui = {
     if (!shown.length) return '';
     return `<ul>${shown.map((i) => `<li>${window.ui.text(i)}</li>`).join('')}</ul>`;
   },
+  // Photo or video, from a JSON item with "image" and/or "video" (see README.md, "Videos").
+  // If "video" is set it wins: an MP4 with player controls, using "poster" (optional) as the still
+  // frame shown before playback. Otherwise an <img> from "image". '' if neither is set.
+  // "autoplay": true starts the video by itself, muted and in a loop (browsers only allow muted
+  // autoplay); the controls stay, so visitors can pause it or turn the sound on. Visitors who asked
+  // their system for reduced motion get the normal, non-autoplaying player.
+  media(item, cls) {
+    const m = item || {};
+    const dm = window.dataManager;
+    const esc = window.ui.esc;
+    const klass = cls ? ` class="${esc(cls)}"` : '';
+    if (window.ui.visible(m.video)) {
+      const poster = window.ui.visible(m.poster) ? ` poster="${esc(dm.asset(m.poster))}"` : '';
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const play = m.autoplay === true && !reduceMotion ? ' autoplay muted loop preload="auto"' : ' preload="metadata"';
+      return `<video${klass} controls playsinline${play}${poster} aria-label="${esc(m.alt)}">`
+        + `<source src="${esc(dm.asset(m.video))}" type="video/mp4">`
+        + `Your browser cannot play this video. <a href="${esc(dm.asset(m.video))}">Download it</a>.</video>`;
+    }
+    if (window.ui.visible(m.image)) return `<img${klass} src="${esc(dm.asset(m.image))}" alt="${esc(m.alt)}" loading="lazy">`;
+    return '';
+  },
   showError(container, what) {
     if (container) container.innerHTML = `<div class="error-message">Unable to load ${what}. Please try again later.</div>`;
   },

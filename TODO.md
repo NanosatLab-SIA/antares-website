@@ -27,6 +27,7 @@ Shown on `pages/projects.html` and on each project page (`pages/project.html?id=
 
 ### APHRODITE
 
+- [ ] **Main video** (`assets/videos/projects/aphrodite.mp4`, autoplay on): optional still image for `videoPoster`, shown while the video loads.
 - [ ] `partners`: other partners.
 - [ ] `period`: project start and end.
 - [ ] `agreement`: ASI agreement number.

@@ -1,5 +1,5 @@
 {
-  "_readme": "Projects shown on pages/projects.html and, one by one, on pages/project.html?id=<id>. Empty values are not shown; what is still missing is listed in TODO.md. Statuses are as of December 2026. Images are relative to the site root; replace the placeholder files keeping the same names.",
+  "_readme": "Projects shown on pages/projects.html and, one by one, on pages/project.html?id=<id>. Empty values are not shown; what is still missing is listed in TODO.md. Statuses are as of December 2026. Images are relative to the site root; replace the placeholder files keeping the same names. Videos: set 'video' (and optionally 'videoPoster', and 'videoAutoplay': true to start it by itself, muted and looping) to show an MP4 instead of 'image' at the top of the project page; a gallery item can be { \"video\": ..., \"poster\": ..., \"autoplay\": true, \"alt\": ... } instead of { \"image\": ..., \"alt\": ... }. See README.md, 'Videos'.",
   "projects": [
     {
       "id": "aphrodite",
@@ -19,6 +19,9 @@
       "period": "",
       "agreement": "",
       "image": "assets/images/projects/aphrodite.jpg",
+      "video": "assets/videos/projects/aphrodite.mp4",
+      "videoPoster": "",
+      "videoAutoplay": true,
       "imageCaption": "",
       "summary": "Lab-on-chip analysis of salivary biomarkers of astronauts. Five experimental sessions were carried out aboard the ISS in 2026.",
       "overview": [
