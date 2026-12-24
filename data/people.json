@@ -40,9 +40,11 @@
           "name": "Michela Cutigni",
           "role": "PhD Student",
           "email": "b64:bWljaGVsYS5jdXRpZ25pQHVuaXJvbWExLml0",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Microfluidics, Space Missions, Space Biomedicine, Payload, Lab-on-Chip",
+          "image": "assets/images/people/michela-cutigni.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0009-0008-2539-1550"
+          }
         },
         {
           "name": "Lorenzo Nardi",
@@ -78,9 +80,11 @@
           "name": "Giulia Petrucci",
           "role": "PhD Student",
           "email": "b64:Zy5wZXRydWNjaUB1bmlyb21hMS5pdA==",
-          "interests": "",
-          "image": "assets/images/people/person-placeholder.jpg",
-          "links": {}
+          "interests": "Lab-on-Chip Systems, Amorphous Silicon Devices, Thin-Film Technology, Flexible Electronics",
+          "image": "assets/images/people/giulia-petrucci.jpg",
+          "links": {
+            "ORCID": "https://orcid.org/0009-0006-9771-7498"
+          }
         },
         {
           "name": "Elisa Rosella",
