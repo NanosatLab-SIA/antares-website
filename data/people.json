@@ -1,8 +1,8 @@
 {
   "_readme": "People shown on pages/people.html. Photos: square images in assets/images/people/ (e.g. 600×600). Publish personal data and photos only with each person's consent. Empty values are not shown; what is still missing is listed in TODO.md. E-mail addresses are stored base64-encoded with a 'b64:' prefix, so they are not in plain text in the repository (see README.md, 'E-mail addresses').",
   "leader": {
-    "name": "Prof. Augusto Nascetti",
-    "title": "Group Leader · Electronics (IINF-01/A)",
+    "name": "Dr. Augusto Nascetti",
+    "title": "Full Professor of Electronics (IINF-01/A)",
     "affiliation": "School of Aerospace Engineering, Sapienza University of Rome",
     "image": "assets/images/people/augusto-nascetti.jpg",
     "bio": "His research covers thin-film devices and radiation detectors, low-noise electronics, highly integrated lab-on-chip systems for space and onboard electronics for small satellites. He coordinated the Horizon Europe project ALCYONE and led the development of the AstroBio CubeSat mission.",
